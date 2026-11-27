@@ -49,3 +49,22 @@ Every ``.svg`` diagram—whether a construction hero or an inline ``.euclid-grap
 -----------------------------------------
 
 * Run ``publish social-banner --force`` to generate ``1280×640px`` OpenGraph banners (``docsrc/_static/social/banner.png`` and ``<book>.png``) alongside the ``1280×640px`` GitHub repository social preview banner (``docsrc/_static/social/github.png``).
+
+----
+
+5. Canonical Book Codex Hierarchy, Collections, Tracks & Outline
+----------------------------------------------------------------
+
+Every Book Codex in GEOMETOR follows a single **Folder-Per-Unit · English-is-``index.rst``** architecture enforced by ``photon-platform/publish`` and checked via ``publish audit-book``:
+
+* **Single Book Root (``:book_title:``)**: Declare ``:layout: book`` and ``:book_title:`` strictly on ``docsrc/<book_slug>/index.rst``—never on inner volumes, books, or chapters.
+* **Folder-Per-Unit Packaging**: Every canonical reading unit is a directory ``<unit_slug>/`` whose ``index.rst`` **is** the English authorial text, with bare companion siblings in strict English-first order:
+  1. ``index.rst`` — **English** (primary authorial voice + co-located ``.. picture::`` graphics)
+  2. ``<lang>.rst`` — **Original Witness** (``el.rst``, ``la.rst``, ``de.rst``, ``fr.rst``, ``it.rst``, ``da.rst``; omitted for English-original works)
+  3. ``summary.rst`` — **Summary** (optional plain-English overview & modern symbolic bridge)
+  4. ``notes.rst`` — **Notes** (optional archival provenance, textual variants, and cross-corpus links; use ``commentary.rst`` only for named historical commentaries such as Heath's Euclid)
+* **Zero Boilerplate Toctrees or Tracks**: ``photon-platform/publish`` auto-detects English-first companion tracks (including ``title-<lang>.rst`` on Book Title Pages) and auto-registers bare companion files into hidden toctrees. Containers use ``.. collection::`` with ``:sort: order`` alone—never duplicate children in a second hidden ``.. toctree::`` or a manual bulleted outline.
+* **Four-Zone Container Purity**: Keep Book/Chapter container pages clean (title, native rubric, author's own preamble if one exists, and ``.. collection::``). Place editorial chapter synopses in ``<chapter>/summary.rst`` and folio/edition provenance in ``<chapter>/notes.rst``—never add manual ``Parallel Reading Tracks`` link lists in page bodies.
+* **Consistent Full-Width Nav Banner & Full-Book Outline**: ``book_layout.html`` keeps ``header.book-header`` and ``footer.book-footer`` at a consistent outer-border width across every book page (with ``← Prev`` and ``Next →`` anchored to the outer borders while prose stays centered at ``46rem``). Every book automatically receives a full-page ``<book>/outline.html``, an instant slide-over **Outline** drawer in the header/footer, and the ``.. book-outline::`` directive.
+* **Shared Repo Apparatus**: Keep ``bibliography.rst``, ``glossary.rst``, and ``people/index.rst`` at ``docsrc/`` root (shared across books in the repo), avoiding duplicate copies inside ``docsrc/<book>/``.
+* **Compliance Gate**: Run ``publish audit-book`` alongside ``publish build`` before merging.
