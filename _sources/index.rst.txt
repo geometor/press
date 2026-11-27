@@ -29,7 +29,7 @@ Editions, Studios & Collections
 
       .. rubric:: Imprint System · Five Mineral Spine Series · 12 Lookbook Plates
 
-      **Print Editions, Brand Architecture & Visual Lookbook** — Explore the *Vesica-to-* $\phi$ colophon, golden-ratio Aldine page canons, and the five mineral-pigment spine series (*Fontes Geometrici*, *Bibliotheca Noetica*, *Synthesis & Constructio*, *Morphogenesis & Natura*, and *Instrumenta & Machina*) across twelve visual concept plates.
+      **Print Editions, Brand Architecture & Visual Lookbook** — Explore the *Vesica-to-* :math:`\phi` colophon, golden-ratio Aldine page canons, and the five mineral-pigment spine series (*Fontes Geometrici*, *Bibliotheca Noetica*, *Synthesis & Constructio*, *Morphogenesis & Natura*, and *Instrumenta & Machina*) across twelve visual concept plates.
 
       .. container:: home-actions
 
