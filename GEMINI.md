@@ -4,7 +4,7 @@ Editorial, brand, typographic, and multi-format product headquarters for **GEOME
 
 ## Purpose
 
-`geometor/press` maintains the master catalog ("the Shelf"), brand architecture, parametric cover/spine design standards, lookbook concept plates, and interactive object studios across all 47+ repositories in `/home/phi/PROJECTS/geometor` (and sibling imprints such as `phiarchitect/GOR-9`).
+`geometor/press` maintains the master catalog ("the Shelf"), brand architecture, parametric cover/spine design standards, lookbook concept plates, and interactive object studios across all 65+ repositories in `/home/phi/PROJECTS/geometor` (and sibling imprints such as `phiarchitect/GOR-9`).
 
 ## Key Paths
 

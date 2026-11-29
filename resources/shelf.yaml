@@ -822,6 +822,260 @@ catalog:
     derived_products: []
 
   # ---------------------------------------------------------------------------
+  # EXPANDED CANON, MATHEMATICAL CATALOGS & INFRASTRUCTURE (18 REPOS)
+  # ---------------------------------------------------------------------------
+  - repo: "cusa"
+    series: "fontes"
+    stage: "stage_3_codex_draft"
+    version: "0.1.5"
+    metrics: { docsrc_rst: 147, folios: 0, svgs: 10, py_modules: 16 }
+    works:
+      - slug: "de_docta_ignorantia"
+        title: "On Learned Ignorance & Mathematical Writings"
+        subtitle: "De Docta Ignorantia (1440) & Scripta Mathematica"
+        author: "Nicholas of Cusa"
+        year: "1440"
+        languages: ["la", "en"]
+      - slug: "de_mathematicis_complementis"
+        title: "De Mathematicis Complementis"
+        author: "Nicholas of Cusa"
+        year: "1453"
+        languages: ["la", "en"]
+    formats: ["web_codex", "epub3", "print_trade_en"]
+    derived_products: []
+
+  - repo: "piero"
+    series: "fontes"
+    stage: "stage_2_constructing"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 20, folios: 0, svgs: 1, py_modules: 3 }
+    works:
+      - slug: "quinque_corporibus"
+        title: "On the Five Regular Bodies"
+        subtitle: "Libellus de Quinque Corporibus Regularibus"
+        author: "Piero della Francesca"
+        year: "1482"
+        languages: ["la", "it", "en"]
+    formats: ["web_codex", "epub3"]
+    derived_products: []
+
+  - repo: "pascal"
+    series: "fontes"
+    stage: "stage_3_codex_draft"
+    version: "0.1.1"
+    metrics: { docsrc_rst: 32, folios: 0, svgs: 5, py_modules: 6 }
+    works:
+      - slug: "essay_coniques_1640"
+        title: "Essay on Conics"
+        subtitle: "Essay pour les Coniques"
+        author: "Blaise Pascal"
+        year: "1640"
+        languages: ["fr", "en"]
+    formats: ["web_codex", "epub3"]
+    derived_products: []
+
+  - repo: "pasch"
+    series: "noetica"
+    stage: "stage_3_codex_draft"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 44, folios: 0, svgs: 5, py_modules: 5 }
+    works:
+      - slug: "vorlesungen_1882"
+        title: "Lectures on Modern Geometry"
+        subtitle: "Vorlesungen über neuere Geometrie"
+        author: "Moritz Pasch"
+        year: "1882"
+        languages: ["de", "en"]
+    formats: ["web_codex", "epub3"]
+    derived_products: []
+
+  - repo: "euler"
+    series: "synthesis"
+    stage: "stage_3_codex_draft"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 51, folios: 0, svgs: 2, py_modules: 5 }
+    works:
+      - slug: "solutio_facilis_1765"
+        title: "An Easy Solution of Certain Very Difficult Geometric Problems"
+        subtitle: "Solutio facilis problematum quorumdam geometricorum difficillimorum"
+        author: "Leonhard Euler"
+        year: "1765"
+        languages: ["la", "en"]
+    formats: ["web_codex", "epub3"]
+    derived_products: []
+
+  - repo: "mascheroni"
+    series: "synthesis"
+    stage: "stage_4_codex_live"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 265, folios: 181, svgs: 90, py_modules: 4 }
+    works:
+      - slug: "geometria_del_compasso"
+        title: "The Geometry of the Compass"
+        subtitle: "La Geometria del Compasso"
+        author: "Lorenzo Mascheroni"
+        year: "1797"
+        languages: ["it", "en"]
+    formats: ["web_codex", "epub3", "print_trade_en"]
+    derived_products: []
+
+  - repo: "steiner"
+    series: "synthesis"
+    stage: "stage_4_codex_live"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 242, folios: 94, svgs: 31, py_modules: 4 }
+    works:
+      - slug: "constructionen_1833"
+        title: "Geometrical Constructions"
+        subtitle: "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises"
+        author: "Jakob Steiner"
+        year: "1833"
+        languages: ["de", "en"]
+    formats: ["web_codex", "epub3", "print_trade_en"]
+    derived_products: []
+
+  - repo: "levels"
+    series: "synthesis"
+    stage: "stage_4_codex_live"
+    version: "0.3.1"
+    metrics: { docsrc_rst: 84, folios: 0, svgs: 1288, py_modules: 8 }
+    works:
+      - slug: "levels"
+        title: "Levels: Exhaustive Compass-and-Straightedge Constructions"
+        author: "phi ARCHITECT"
+        year: "2026"
+        languages: ["en", "python"]
+    formats: ["web_codex", "print_monograph"]
+    derived_products: []
+
+  - repo: "polyhedra"
+    series: "synthesis"
+    stage: "stage_3_codex_draft"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 73, folios: 0, svgs: 103, py_modules: 14 }
+    works:
+      - slug: "solids"
+        title: "Catalog of Polyhedra: Exact Symbolic Platonic, Archimedean & Keplerian Solids"
+        author: "GEOMETOR"
+        year: "2026"
+        languages: ["en", "python"]
+    formats: ["web_codex", "print_monograph"]
+    derived_products: []
+
+  - repo: "gibert"
+    series: "synthesis"
+    stage: "stage_2_constructing"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 29, folios: 0, svgs: 12, py_modules: 7 }
+    works:
+      - slug: "catalog"
+        title: "Catalogue of Triangle Cubics"
+        author: "Bernard Gibert · GEOMETOR"
+        year: "2000"
+        languages: ["en", "python"]
+    formats: ["web_codex"]
+    derived_products: []
+
+  - repo: "heptadecagon"
+    series: "synthesis"
+    stage: "stage_3_codex_draft"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 25, folios: 0, svgs: 5, py_modules: 10 }
+    works:
+      - slug: "catalog"
+        title: "The Regular Heptadecagon (17-gon)"
+        subtitle: "Three Exact Symbolic Constructions & Gauss's √17 Radical Tower"
+        author: "phi ARCHITECT"
+        year: "2026"
+        languages: ["en", "python"]
+    formats: ["web_codex"]
+    derived_products: []
+
+  - repo: "huntley"
+    series: "synthesis"
+    stage: "stage_2_constructing"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 19, folios: 0, svgs: 1, py_modules: 4 }
+    works:
+      - slug: "catalog"
+        title: "The Divine Proportion — Mathematical Catalog & Concordance"
+        author: "H. E. Huntley · GEOMETOR"
+        year: "1970"
+        languages: ["en", "python"]
+    formats: ["web_codex"]
+    derived_products: []
+
+  - repo: "livio"
+    series: "synthesis"
+    stage: "stage_2_constructing"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 25, folios: 0, svgs: 1, py_modules: 5 }
+    works:
+      - slug: "catalog"
+        title: "The Golden Ratio — Mathematical Catalog, Myth Triage & Concordance"
+        author: "Mario Livio · GEOMETOR"
+        year: "2002"
+        languages: ["en", "python"]
+    formats: ["web_codex"]
+    derived_products: []
+
+  - repo: "posamentier"
+    series: "synthesis"
+    stage: "stage_3_codex_draft"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 51, folios: 0, svgs: 21, py_modules: 7 }
+    works:
+      - slug: "catalog"
+        title: "The Glorious Golden Ratio — Mathematical Catalog & Concordance"
+        author: "Alfred S. Posamentier & Ingmar Lehmann · GEOMETOR"
+        year: "2011"
+        languages: ["en", "python"]
+    formats: ["web_codex"]
+    derived_products: []
+
+  - repo: "hambidge"
+    series: "natura"
+    stage: "stage_3_codex_draft"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 35, folios: 0, svgs: 3, py_modules: 4 }
+    works:
+      - slug: "dynamic_symmetry"
+        title: "The Elements of Dynamic Symmetry"
+        subtitle: "The Greek Vase & The Diagonal"
+        author: "Jay Hambidge"
+        year: "1920"
+        languages: ["en"]
+    formats: ["web_codex", "epub3"]
+    derived_products: []
+
+  - repo: "catalog"
+    series: "architectura"
+    stage: "engine"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 53, folios: 0, svgs: 1, py_modules: 1 }
+    works: []
+    formats: ["web_portal"]
+    derived_products: []
+
+  - repo: "constructions"
+    series: "architectura"
+    stage: "engine"
+    version: "0.1.0"
+    metrics: { docsrc_rst: 1, folios: 0, svgs: 1, py_modules: 0 }
+    works: []
+    formats: ["web_portal"]
+    derived_products: []
+
+  - repo: "elementarium"
+    series: "architectura"
+    stage: "engine"
+    version: "0.2.0"
+    metrics: { docsrc_rst: 14, folios: 0, svgs: 8, py_modules: 12 }
+    works: []
+    formats: ["web_docs", "print_monograph"]
+    derived_products: []
+
+  # ---------------------------------------------------------------------------
   # SIBLING IMPRINT CANDIDATE (PHI ARCHITECT)
   # ---------------------------------------------------------------------------
   - repo: "phiarchitect/GOR-9"
