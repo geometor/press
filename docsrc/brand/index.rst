@@ -1,5 +1,8 @@
 :navigation: header
 :order: 10
+:kicker: Imprint System · Five Mineral Spine Series · 12 Lookbook Plates
+:description: Explore the Vesica-to- \phi colophon, golden-ratio Aldine page canons, and the five mineral-pigment spine series (Fontes Geometrici, Bibliotheca Noetica, Synthesis & Constructio, Morphogenesis &…
+:card_image: _static/lookbook/shelf-5-series-lineup.jpg
 
 ==============================
 Brand, Series & Print Strategy

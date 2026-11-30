@@ -1,6 +1,9 @@
 :navigation: header
 :order: 35
 :nav_title: Portraits
+:kicker: 48 Author Medallions · Zero Bézier Curves · Line & Circle Geometry
+:description: Browse the 48-figure pantheon of classical and modern geometers—from Plato, Euclid, and Archimedes to Pacioli, Kepler, Hilbert.
+:card_image: _static/portraits/geometor_portraits_poster.png
 
 ==================================
 Compass-and-Straightedge Portraits
