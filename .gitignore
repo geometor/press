@@ -30,3 +30,4 @@ scratch/
 *.tmp
 *.bak
 .DS_Store
+docsrc/_static/social/*.png.sha

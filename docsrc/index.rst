@@ -35,7 +35,7 @@ Key Features
 
    .. container:: home-feature-card
 
-      **48-Repository Readiness Census**
+      **66-Repository Readiness Census**
 
       Track every GEOMETOR codex and catalog in ``resources/shelf.yaml`` across print quartos, EPUB 3.3 editions, collector decks, and broadsides.
 
@@ -62,7 +62,7 @@ Reference & Project
 
       * :doc:`Brand & Print Strategy <brand/index>` — Imprint architecture, mineral series, and fulfillment tiers
       * :doc:`Codex & SVG Standards <standards/index>` — Canonical engineering checklist for XML-strict SVGs and Book Codices
-      * :doc:`Shelf Readiness Manifest <manifest/index>` — Full multi-format census across 48 repositories
+      * :doc:`Shelf Readiness Manifest <manifest/index>` — Full multi-format census across 66 repositories
 
    .. container:: home-col
 
