@@ -17,62 +17,16 @@ GEOMETOR Press
 Editions, Studios & Collections
 -------------------------------
 
-.. container:: home-book-hero
+.. card:: brand/index
+   :layout: hero
+   :highlights: Visual Concept Lookbook <lookbook/index>, Master Shelf Census <manifest/index>
 
-   .. container:: home-book-thumb
+.. card:: studios/index
+   :layout: hero
+   :highlights: Codex & SVG Standards <standards/index>
 
-      .. image:: _static/lookbook/shelf-5-series-lineup.jpg
-         :alt: GEOMETOR Press 5-Series Clothbound Spine and Cover Shelf Study
-         :target: brand/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Imprint System · Five Mineral Spine Series · 12 Lookbook Plates
-
-      **Print Editions, Brand Architecture & Visual Lookbook** — Explore the *Vesica-to-* :math:`\phi` colophon, golden-ratio Aldine page canons, and the five mineral-pigment spine series (*Fontes Geometrici*, *Bibliotheca Noetica*, *Synthesis & Constructio*, *Morphogenesis & Natura*, and *Instrumenta & Machina*) across twelve visual concept plates.
-
-      .. container:: home-actions
-
-         * :doc:`Brand & Spine Series → <brand/index>`
-         * :doc:`Visual Concept Lookbook → <lookbook/index>`
-         * :doc:`Master Shelf Census → <manifest/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/lookbook/object-golden-deck-cards.jpg
-         :alt: GEOMETOR Press Collector Card Decks and Tactile Editions
-         :target: studios/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Interactive Workbenches · Covers, Cards & Museum Broadsides
-
-      **Parametric Cover & Artifact Studios** — Launch live browser workbenches for parametric SVG book covers, foil spines, 3D collector card decks (*The Golden Deck*, *Centers of the Triangle*, *Leonardo's 60 Polyhedra*), and ``18″ × 24″`` / ``24″ × 36″`` archival broadsides with one-click vector export.
-
-      .. container:: home-actions
-
-         * :doc:`Open Parametric Studios → <studios/index>`
-         * :doc:`Codex & SVG Standards → <standards/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/portraits/geometor_portraits_poster.png
-         :alt: 48 Compass-and-Straightedge Author Portraits Poster
-         :target: portraits/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: 48 Author Medallions · Zero Bézier Curves · Line & Circle Geometry
-
-      **Compass-and-Straightedge Portraits** — Browse the 48-figure pantheon of classical and modern geometers—from Plato, Euclid, and Archimedes to Pacioli, Kepler, Hilbert, and Kimberling—drawn strictly from straight lines and circular arcs for title pages and collector editions.
-
-      .. container:: home-actions
-
-         * :doc:`View Portrait Gallery → <portraits/index>`
+.. card:: portraits/index
+   :layout: hero
 
 Key Features
 ------------

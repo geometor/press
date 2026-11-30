@@ -1,5 +1,8 @@
 :navigation: header
 :order: 40
+:kicker: Interactive Workbenches · Covers, Cards & Museum Broadsides
+:description: Launch live browser workbenches for parametric SVG book covers, foil spines, 3D collector card decks (The Golden Deck, Centers of the Triangle, Leonardo's 60 Polyhedra).
+:card_image: _static/lookbook/object-golden-deck-cards.jpg
 
 ==============================
 Interactive Parametric Studios

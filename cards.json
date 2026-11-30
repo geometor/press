@@ -17,9 +17,12 @@
       "type": "article",
       "title": "Brand, Series & Print Strategy",
       "url": "https://geometor.github.io/press/brand/",
-      "description": "Public Imprint: GEOMETOR Press (“Exploring the Architecture of All That Is — Exact Symbolic & Classical Editions”), anchored at geometor.com with the Vesica-to- \\phi construction as its universal printer’s mark and spine colophon.",
-      "description_source": "fallback",
+      "kicker": "Imprint System · Five Mineral Spine Series · 12 Lookbook Plates",
+      "hero_kicker": "Imprint System · Five Mineral Spine Series · 12 Lookbook Plates",
+      "description": "Explore the Vesica-to- phi colophon, golden-ratio Aldine page canons, and the five mineral-pigment spine series (Fontes Geometrici, Bibliotheca Noetica, Synthesis & Constructio, Morphogenesis &…",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/press/_static/medallion.svg",
+      "image": "https://geometor.github.io/press/_static/lookbook/shelf-5-series-lineup.jpg",
       "image_alt": "Brand, Series & Print Strategy"
     },
     "changelog": {
@@ -1010,9 +1013,12 @@
       "type": "article",
       "title": "Compass-and-Straightedge Portraits",
       "url": "https://geometor.github.io/press/portraits/",
-      "description": "To give every author gallery, person card, and book title page a unified geometric signature, GEOMETOR Press constructs vector portraits strictly from straight lines and circular arcs—with zero Bézier curves—calibrated over verified…",
-      "description_source": "fallback",
+      "kicker": "48 Author Medallions · Zero Bézier Curves · Line & Circle Geometry",
+      "hero_kicker": "48 Author Medallions · Zero Bézier Curves · Line & Circle Geometry",
+      "description": "Browse the 48-figure pantheon of classical and modern geometers—from Plato, Euclid, and Archimedes to Pacioli, Kepler, Hilbert.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/press/_static/medallion.svg",
+      "image": "https://geometor.github.io/press/_static/portraits/geometor_portraits_poster.png",
       "image_alt": "Compass-and-Straightedge Portraits"
     },
     "standards/index": {
@@ -1035,9 +1041,12 @@
       "type": "article",
       "title": "Interactive Parametric Studios",
       "url": "https://geometor.github.io/press/studios/",
-      "description": "Both parametric SVG design studios live in demos/ as zero-CDN, offline-ready HTML applications and are embedded directly below. Every specimen can be exported on the spot as a clean vector .svg file.",
-      "description_source": "fallback",
+      "kicker": "Interactive Workbenches · Covers, Cards & Museum Broadsides",
+      "hero_kicker": "Interactive Workbenches · Covers, Cards & Museum Broadsides",
+      "description": "Launch live browser workbenches for parametric SVG book covers, foil spines, 3D collector card decks (The Golden Deck, Centers of the Triangle, Leonardo’s 60 Polyhedra).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/press/_static/medallion.svg",
+      "image": "https://geometor.github.io/press/_static/lookbook/object-golden-deck-cards.jpg",
       "image_alt": "Interactive Parametric Studios"
     }
   },
