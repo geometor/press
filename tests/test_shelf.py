@@ -17,7 +17,7 @@ from geometor.press.shelf import DEFAULT_RESOURCES_DIR
 
 def test_version() -> None:
     """Package exposes expected semantic version."""
-    assert __version__ == "0.1.1"
+    assert __version__ == "0.1.2"
 
 
 def test_load_shelf_yaml_and_json_parity() -> None:
@@ -76,7 +76,7 @@ def test_census_snapshot_and_live_scan() -> None:
     press_root = Path(__file__).resolve().parents[1]
     live = scan_repo(press_root)
     assert live.name == "press"
-    assert live.version in {"0.1.0", "0.1.1"}
+    assert live.version == __version__
     assert live.py_files >= 4
     assert live.has_demos is True
 

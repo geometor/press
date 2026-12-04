@@ -2,6 +2,11 @@
 Changelog
 =========
 
+0.1.2 (2026-12-04)
+------------------
+
+- **Right Margin Rail Editorial Standard & Chronicle Log**: Added Section 6 to ``docsrc/standards/index.rst`` codifying canonical loci (``:locus:`` & auto-promoted Bekker/Stephanus/Aquinas/Purple Numbers), marginal Euclid justifications (``:just:``, ``.. assertion::``, ``.. subclause::``), and first-class marginalia (``:margin:`` / ``.. margin::``) across GEOMETOR Press codices, and logged the ``publish v0.13.0`` rollout and Kepler/Ceva pilots in ``docsrc/log/26.338-right-margin-rail.rst``.
+
 0.1.1 (2026-11-15)
 ------------------
 
