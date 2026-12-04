@@ -1,0 +1,22 @@
+:date: 2026-12-04
+:type: log
+:tags: geometor-press, publish, marginalia, loci, justifications, typography, codex
+
+==============================================================================
+Unified Right Margin Rail: Loci, Justifications & Marginalia in Press Editions
+==============================================================================
+
+Adopted the unified **Right Margin Rail** (``photon-platform/publish`` ``v0.13.0``) across **GEOMETOR Press** Book Codices so canonical paragraph locators, deductive justifications, and authentic historical marginalia float beside their exact anchor lines in the outer margin—honoring Renaissance and classical print mise-en-page instead of relegating marginalia to bottom footnotes.
+
+Highlights
+----------
+
+- **Zero-Edit Automatic Locus Promotion**: Existing codices automatically float canonical tags into the right margin without modifying source RST—including **Aristotle** Bekker anchors (plus inline Greek ``[1016b]`` column markers), **Plato** Stephanus anchors (numerically sorted and collapsed, e.g., ``509e–510a``, ``510c–d``), **Aquinas** Summa and Commentary loci (``lib. 1 l. 19 n. 1``, ``I q. 84 a. 6 arg. 1``), and **Engelbart** Purple Numbers (``1a1``–``1b2``)—alongside the explicit ``:locus:`` inline role for new editions.
+- **Heath's Euclid Marginal Justifications**: Bracketed ``:just:`` citations (``[Post. 3]``, ``[Def. 15]``, ``[C. N. 1]``) and ``.. assertion::`` / ``.. subclause::`` justifications align cleanly in a dedicated right column alongside centered geometric proofs, while unbracketed commentary prose citations (Proclus, Pacioli) remain inline and tables, footnotes, and interactive step players stay locally fenced.
+- **First-Class Marginalia** (``:margin:`` & ``.. margin::``) — Pilot Migrations:
+
+  - **Kepler** (``v0.3.4``) — Migrated all **108** Latin printed marginalia in *Harmonices Mundi* Book IV, Cap. VII (folios ``0247``–``0265``) and **102** English ``*[In the margin: ...]*`` glosses to native ``:margin:`` sidenotes (preserving all ``*Nota diplomatica*`` textual notes as bottom footnotes and preserving Kepler's explicit ``*`` callout marks).
+  - **Ceva** (``v0.2.4``) — Migrated all **11** 1678 printed marginalia in *De lineis rectis* Book II, Prop. IX & Lemmas IV–V (folios ``0062``–``0063``) to ``:margin:`` sidenotes, including live InterSphinx cross-references (``2. sexti.`` linking directly to Euclid VI.2).
+
+- **Responsive Three-Tier Typography & Secondary Formats**: Container-queried ``.book-content`` keeps the ``46rem`` reading column centered on ``1920px+``/QHD displays, shifts the reading spread smoothly left on ``1440px–1760px`` laptops so the right rail stays unclipped between sidebars, and collapses gracefully to inline locus pills and clickable ``.margin-toggle`` buttons on mobile—paired with greedy collision resolution (``js/margin_notes.js``), print stylesheets, and EPUB 3.3 styling.
+- **Press Standards & Publish Reference**: Codified the Right Margin Rail in :ref:`Section 6 of the GEOMETOR Press Codex Standards <press-standards>`, paired with complete directive and role references in `PHOTON • publish <https://photon-platform.github.io/publish/usage/index.html>`_.

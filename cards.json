@@ -32,7 +32,7 @@
       "title": "Changelog",
       "url": "https://geometor.github.io/press/changelog.html",
       "kicker": "GEOMETOR • press",
-      "description": "Ensure canonical GEOMETOR logo.png and favicon.ico brand assets are provisioned in docsrc/_static/ and rendered in site headers and browser tabs.",
+      "description": "Right Margin Rail Editorial Standard & Chronicle Log: Added Section 6 to docsrc/standards/index.rst codifying canonical loci (:locus: & auto-promoted Bekker/Stephanus/Aquinas/Purple Numbers), marginal Euclid justifications (:just:, ..…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/press/_static/medallion.svg",
       "image_alt": "Changelog"
@@ -71,6 +71,30 @@
           "cards",
           "posters",
           "publish"
+        ]
+      }
+    },
+    "log/26.338-right-margin-rail": {
+      "id": "log/26.338-right-margin-rail",
+      "docname": "log/26.338-right-margin-rail",
+      "type": "log",
+      "title": "Unified Right Margin Rail: Loci, Justifications & Marginalia in Press Editions",
+      "url": "https://geometor.github.io/press/log/26.338-right-margin-rail.html",
+      "kicker": "GEOMETOR • press",
+      "description": "Adopted the unified Right Margin Rail (photon-platform/publish v0.13.0) across GEOMETOR Press Book Codices so canonical paragraph locators, deductive justifications, and authentic historical marginalia float beside their exact anchor…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/press/_static/medallion.svg",
+      "image_alt": "Unified Right Margin Rail: Loci, Justifications & Marginalia in Press Editions",
+      "facets": {
+        "date": "2026-12-04",
+        "tags": [
+          "geometor-press",
+          "publish",
+          "marginalia",
+          "loci",
+          "justifications",
+          "typography",
+          "codex"
         ]
       }
     },

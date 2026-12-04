@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
@@ -161,6 +161,17 @@
         <li><p><strong>Compliance Gate</strong>: Run <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">audit-book</span></code> alongside <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">build</span></code> before merging.</p></li>
         </ul>
         </section>
+        <hr class="docutils" />
+        <section class="level-2" id="unified-right-margin-rail-loci-justifications-marginalia">
+        <h2>6. Unified Right Margin Rail (Loci, Justifications &amp; Marginalia)<a class="headerlink" href="#unified-right-margin-rail-loci-justifications-marginalia" title="Link to this heading">¶</a></h2>
+        <p>Every <code class="docutils literal notranslate"><span class="pre">:layout:</span> <span class="pre">book</span></code> edition built on <code class="docutils literal notranslate"><span class="pre">photon-platform/publish</span></code> (<code class="docutils literal notranslate"><span class="pre">v0.13.0+</span></code>) reserves a responsive <strong>Right Margin Rail</strong> for three scholarly annotation classes—preserving classical book typography across QHD (centered <code class="docutils literal notranslate"><span class="pre">46rem</span></code> spread), laptop (left-shifted spread), mobile (inline pills and clickable toggles), print, and EPUB 3.3:</p>
+        <ul class="simple">
+        <li><p><strong>Canonical Paragraph &amp; Passage Loci</strong> (<code class="docutils literal notranslate"><span class="pre">:locus:</span></code> &amp; Auto-Promotion): Keep Bekker anchors (<code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">_bekker-...:</span></code>), Stephanus anchors (<code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">_stephanus-...:</span></code>), and leading canonical <code class="docutils literal notranslate"><span class="pre">**[tag]**</span></code> locators (Engelbart Purple Numbers, Aquinas <em>Summa</em> / Commentary numbers) in standard form—<code class="docutils literal notranslate"><span class="pre">publish</span></code> automatically promotes, sorts, and collapses them into right-margin self-permalinks. For new texts, declare canonical tags explicitly with <code class="docutils literal notranslate"><span class="pre">:locus:</span></code>.</p></li>
+        <li><p><strong>Deductive Justifications</strong> (<code class="docutils literal notranslate"><span class="pre">:just:</span></code>, <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">assertion::</span></code>, <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">subclause::</span></code>): Bracketed deductive citations (<code class="docutils literal notranslate"><span class="pre">[Post.</span> <span class="pre">3]</span></code>, <code class="docutils literal notranslate"><span class="pre">[Def.</span> <span class="pre">15]</span></code>, <code class="docutils literal notranslate"><span class="pre">[C.</span> <span class="pre">N.</span> <span class="pre">1]</span></code>) and assertion/sub-clause justifications automatically float into the right margin beside their proof lines, while unbracketed mid-sentence prose citations (e.g., Proclus or Pacioli commentary) remain inline.</p></li>
+        <li><p><strong>First-Class Marginalia</strong> (<code class="docutils literal notranslate"><span class="pre">:margin:</span></code> &amp; <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">margin::</span></code> / <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">marginalia::</span></code>): Never banish authentic historical printed marginalia to bottom footnotes or inline <code class="docutils literal notranslate"><span class="pre">*[In</span> <span class="pre">the</span> <span class="pre">margin:</span> <span class="pre">...]*</span></code> parentheticals. Anchor short/mid-paragraph marginal glosses directly at their source phrase via <code class="docutils literal notranslate"><span class="pre">:margin:</span></code> (preceded mid-paragraph by a backslash-space escape; supporting explicit print callout symbols <code class="docutils literal notranslate"><span class="pre">*</span></code> / <code class="docutils literal notranslate"><span class="pre">†</span></code>, safe inline emphasis, and whole-note InterSphinx targets such as <code class="docutils literal notranslate"><span class="pre">2.</span> <span class="pre">sexti.</span> <span class="pre">&lt;euclid:vi.2&gt;</span></code>), and use <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">margin::</span></code> / <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">marginalia::</span></code> for multi-paragraph or diagrammed marginal notes. Reserve standard RST footnotes strictly for diplomatic/textual variants (<code class="docutils literal notranslate"><span class="pre">*Nota</span> <span class="pre">diplomatica*</span></code>) and modern editorial commentary.</p></li>
+        <li><p><strong>Complete Reference</strong>: See the <a class="reference external" href="https://photon-platform.github.io/publish/usage/directives.html">Directives Reference</a>, <a class="reference external" href="https://photon-platform.github.io/publish/usage/roles.html">Inline Roles Reference</a>, and live <a class="reference external" href="https://photon-platform.github.io/publish/usage/margin_rail.html">Right Margin Rail Guide</a> in <code class="docutils literal notranslate"><span class="pre">photon-platform/publish</span></code>.</p></li>
+        </ul>
+        </section>
         </section>
 
       </div>
@@ -202,6 +213,7 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
+        <li><a href="../log/26.338-right-margin-rail.html">Unified Right Margin Rail: Loci, Justifications & Marginalia in Press Editions</a></li>
         <li><a href="../log/26.317-geometor-press-genesis.html">Inaugurating GEOMETOR Press: Master Shelf, Brand Architecture & Studios</a></li>
       </ul>
     </aside>
@@ -210,11 +222,16 @@
       <ul>
         <li><a href="../tags/brand.html">brand</a></li>
         <li><a href="../tags/cards.html">cards</a></li>
+        <li><a href="../tags/codex.html">codex</a></li>
         <li><a href="../tags/covers.html">covers</a></li>
         <li><a href="../tags/geometor-press.html">geometor-press</a></li>
+        <li><a href="../tags/justifications.html">justifications</a></li>
+        <li><a href="../tags/loci.html">loci</a></li>
+        <li><a href="../tags/marginalia.html">marginalia</a></li>
         <li><a href="../tags/posters.html">posters</a></li>
         <li><a href="../tags/publish.html">publish</a></li>
         <li><a href="../tags/shelf.html">shelf</a></li>
+        <li><a href="../tags/typography.html">typography</a></li>
       </ul>
     </aside>
     <aside class="aside-types">
@@ -242,13 +259,14 @@
 
   <script src="../_static/jquery.js?v=5d32c60e"></script>
   <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../_static/documentation_options.js?v=a58bc63e"></script>
+  <script src="../_static/documentation_options.js?v=92734c54"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../_static/js/search_highlight.js"></script>
 
