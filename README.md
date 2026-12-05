@@ -19,14 +19,17 @@
 - [GEOMETOR Press](https://geometor.github.io/press/) — Central publishing house, master shelf manifest, and imprint identity.
 - [Brand & Spine Series System](https://geometor.github.io/press/brand/) — The Five Mineral Spine Series, *Vesica-to-* $\phi$ colophon, and Aldine page canons.
 - [Shelf Readiness Manifest](https://geometor.github.io/press/manifest/) — Comprehensive multi-format product matrix across books, e-books, card decks, and broadsides.
+- [Commercial Market Availability & Rights Audit](https://geometor.github.io/press/market/) — 2026 print competition, Wave 1–4 launch prioritization, and US/EU copyright guardrails across 49 gathered repositories.
+- [Two-Track Production & Print Calibration](https://geometor.github.io/press/production/) — Track 1 POD vs. Track 2 Fine Print House & PNW vendor catalog, white-on-black/foil prepress laws, and the 4-Kit Print Calibration Suite.
 - [Visual Lookbook Plates](https://geometor.github.io/press/lookbook/) — High-resolution concept plates for clothbound covers, foiled spine shelves, and tactile objects.
 - [Interactive Parametric Studios](https://geometor.github.io/press/studios/) — Live browser workbenches for parametric SVG cover generation and 3D collector cards with SVG export.
 
 ## Repository Contents
 
-- `docsrc/` — RST technical documentation, brand guides, and lookbook compiled by [PHOTON publish](https://github.com/photon-platform/publish).
-- `resources/` — Canonical machine-readable shelf manifests (`shelf.yaml`, `shelf.json`) and workspace census.
-- `src/geometor/press/` — Python CLI, typed shelf models, and workspace census scanners.
+- `docsrc/` — RST technical documentation, brand guides, market audit, production handbook, and lookbook compiled by [PHOTON publish](https://github.com/photon-platform/publish).
+- `resources/` — Canonical machine-readable manifests (`shelf`, `market`, `production`, `portraits`) and workspace census.
+- `editions/calibration/` — Regenerable 4-Kit Print Calibration Suite (Books, Cover/Foil, Black-Stock White/Foil Cards, Poster & 300 DPI Prodigi `ART-FOIL` PNG).
+- `src/geometor/press/` — Python CLI (`summary`, `shelf`, `products`, `market`, `vendors`, `calibrate`, `census`), typed manifest models, and PDF/PNG print generators.
 
 ## Local Build & Verification
 

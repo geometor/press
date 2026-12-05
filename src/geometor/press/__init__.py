@@ -2,6 +2,16 @@
 
 from __future__ import annotations
 
+from .calibration import (
+    DEFAULT_CALIBRATION_DIR,
+    DEFAULT_CALIBRATION_STYLE,
+    CalibrationStyle,
+    build_all_calibration_kits,
+    build_kit1_book_interior_pdf,
+    build_kit2_book_cover_pdfs,
+    build_kit3_cards_pdfs,
+    build_kit4_poster_and_prodigi_foil,
+)
 from .census import (
     RepoCensus,
     load_census_snapshot,
@@ -10,6 +20,16 @@ from .census import (
     write_census_json,
 )
 from .cli import run_cli
+from .market import (
+    ClusterSpec,
+    CopyrightGuardrail,
+    MarketAudit,
+    MarketAuditProfile,
+    MarketEntry,
+    WaveSpec,
+    load_market,
+    sync_market_json,
+)
 from .portrait_studies import (
     build_altshiller_court_elements,
     build_apollonius_elements,
@@ -73,6 +93,16 @@ from .portraits import (
     render_medallion_svg,
     tangent_wave_arcs,
 )
+from .production import (
+    CalibrationKitSpec,
+    PaperSpec,
+    PrepressLaw,
+    ProductionCatalog,
+    ProductionProfile,
+    VendorSpec,
+    load_production,
+    sync_production_json,
+)
 from .shelf import (
     CatalogEntry,
     DerivedProduct,
@@ -84,22 +114,38 @@ from .shelf import (
     load_shelf,
 )
 
-__version__ = "0.1.2"
+__version__ = "0.2.0"
 
 __all__ = [
+    "CalibrationKitSpec",
+    "CalibrationStyle",
     "CatalogEntry",
+    "ClusterSpec",
+    "CopyrightGuardrail",
+    "DEFAULT_CALIBRATION_DIR",
+    "DEFAULT_CALIBRATION_STYLE",
     "DerivedProduct",
     "ImprintProfile",
     "MEDALLION_SPEC",
+    "MarketAudit",
+    "MarketAuditProfile",
+    "MarketEntry",
     "MedallionBuilder",
+    "PaperSpec",
     "PortraitRecord",
+    "PrepressLaw",
+    "ProductionCatalog",
+    "ProductionProfile",
     "RepoCensus",
     "RepoMetrics",
     "SeriesSpec",
     "ShelfCatalog",
+    "VendorSpec",
+    "WaveSpec",
     "WorkSpec",
     "__version__",
     "arc_through",
+    "build_all_calibration_kits",
     "build_altshiller_court_elements",
     "build_apollonius_elements",
     "build_aquinas_elements",
@@ -127,6 +173,10 @@ __all__ = [
     "build_huntley_elements",
     "build_kepler_elements",
     "build_kimberling_elements",
+    "build_kit1_book_interior_pdf",
+    "build_kit2_book_cover_pdfs",
+    "build_kit3_cards_pdfs",
+    "build_kit4_poster_and_prodigi_foil",
     "build_klein_elements",
     "build_lemoine_elements",
     "build_leonardo_elements",
@@ -152,13 +202,17 @@ __all__ = [
     "build_wildberger_elements",
     "clip_arc_to_medallion",
     "load_census_snapshot",
+    "load_market",
     "load_portraits",
+    "load_production",
     "load_shelf",
     "render_medallion_coin_svg",
     "render_medallion_svg",
     "run_cli",
     "scan_repo",
     "scan_workspace",
+    "sync_market_json",
+    "sync_production_json",
     "tangent_wave_arcs",
     "write_census_json",
 ]

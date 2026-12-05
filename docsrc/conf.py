@@ -22,11 +22,18 @@ _STUDIOS_DIR.mkdir(parents=True, exist_ok=True)
 for _demo_html in (_REPO_ROOT / "demos").glob("*.html"):
     shutil.copy2(_demo_html, _STUDIOS_DIR / _demo_html.name)
 
-# Publish canonical shelf manifest into _static/ for federated portal builds
-for _shelf_name in ("shelf.json", "shelf.yaml"):
-    _shelf_src = _REPO_ROOT / "resources" / _shelf_name
-    if _shelf_src.is_file():
-        shutil.copy2(_shelf_src, _REPO_ROOT / "docsrc" / "_static" / _shelf_name)
+# Publish canonical shelf, market, and production manifests into _static/ for federated portal builds
+for _manifest_name in (
+    "shelf.json",
+    "shelf.yaml",
+    "market.json",
+    "market.yaml",
+    "production.json",
+    "production.yaml",
+):
+    _manifest_src = _REPO_ROOT / "resources" / _manifest_name
+    if _manifest_src.is_file():
+        shutil.copy2(_manifest_src, _REPO_ROOT / "docsrc" / "_static" / _manifest_name)
 
 from photon_platform.publish.global_conf import *  # noqa: E402, F403
 

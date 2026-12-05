@@ -9,14 +9,21 @@ Editorial, brand, typographic, and multi-format product headquarters for **GEOME
 ## Key Paths
 
 - `resources/shelf.yaml` & `resources/shelf.json`: Canonical machine-readable catalog of series, readiness stages (`stage_1_seed` through `stage_4_codex_live`), book works, print/ebook formats, and derived tactile/digital products (`cards_collector`, `cards_greeting`, `poster`, `app`). Keep `shelf.json` synchronized whenever `shelf.yaml` is edited.
+- `resources/market.yaml` & `resources/market.json`: Canonical 2026 commercial book-market availability, pricing, bilingual-gap, launch-wave, and US/EU copyright audit across 49 gathered repositories (56 distinct works). Keep `market.json` synchronized via `sync_market_json()` whenever `market.yaml` is edited.
+- `resources/production.yaml` & `resources/production.json`: Canonical Two-Track Sovereign Production & Vendor catalog (28 Track 1 POD & Track 2 Fine Print / PNW studios across Books, Cards, Posters & Wall Graphics, 7 archival stocks, 6 prepress physics laws, and 4 calibration kits). Keep `production.json` synchronized via `sync_production_json()`.
 - `resources/census.json`: Empirical file, folio, RST, and SVG census across the workspace.
 - `demos/cover_studio.html` & `demos/cards_posters_studio.html`: Zero-CDN standalone HTML/SVG studios (automatically synced into `docsrc/_static/studios/` during `publish build`).
 - `docsrc/_static/lookbook/`: 12 concept design plates covering the 5-series spine lineup, Round 1 & Round 2 cover systems, collector card decks, greeting cards, and museum broadsides.
+- `docsrc/market/index.rst`: Published 2026 Commercial Market Availability & Rights Audit (Wave 1–4 matrix, 5-cluster competition tables, and translation-hygiene guardrails).
+- `docsrc/production/index.rst`: Published Two-Track Production & Print Calibration Handbook (Books vs. Special Projects vendor roster, white-on-black/foil laws, and 4-Kit Calibration Suite).
 - `docsrc/standards/index.rst`: Canonical Codex, SVG XML, `README.rst` storefront, multi-track Title Page, and `1280×640px` banner standards.
 - `src/geometor/press/`:
   - `shelf.py`: Frozen dataclasses (`ShelfCatalog`, `CatalogEntry`, `WorkSpec`, `DerivedProduct`, `SeriesSpec`) and `load_shelf()`.
+  - `market.py`: Frozen dataclasses (`MarketAudit`, `MarketEntry`, `CopyrightGuardrail`, `WaveSpec`, `ClusterSpec`) and `load_market()` / `sync_market_json()`.
+  - `production.py`: Frozen dataclasses (`ProductionCatalog`, `VendorSpec`, `PaperSpec`, `PrepressLaw`, `CalibrationKitSpec`) and `load_production()` / `sync_production_json()`.
+  - `calibration.py`: 4-Kit Print Calibration Suite generator (`build_all_calibration_kits()` → Book Interior, Cover/Foil, Tarot/A2 Cards + Masks, Poster + Prodigi 3-channel `ART-FOIL` PNG).
   - `census.py`: Read-only workspace scanner (`scan_repo`, `scan_workspace`, `load_census_snapshot`).
-  - `cli.py`: `press` CLI (`summary`, `shelf`, `products`, `census`).
+  - `cli.py`: `press` CLI (`summary`, `shelf`, `products`, `market`, `vendors`, `calibrate`, `census`).
 
 ## Authoring, Scaffolding & Release Process
 

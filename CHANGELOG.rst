@@ -2,6 +2,14 @@
 Changelog
 =========
 
+0.2.0 (2026-12-05)
+------------------
+
+- **added**: Commercial Market Availability & Rights Audit across **49 gathered repositories (56 distinct works)** in ``resources/market.yaml`` / ``resources/market.json``, typed loader :mod:`geometor.press.market` (``load_market()``, ``sync_market_json()``), ``press market`` CLI subcommand, published audit page ``docsrc/market/index.rst``, and chronicle log ``docsrc/log/26.339-market-availability-audit.rst`` (identifying **18 Wave 1 global-PD launch flagships**, **16 never-in-complete-English titles**, and **13 translation-hygiene & copyright guardrails**).
+- **added**: Two-Track Sovereign Production & Vendor Catalog in ``resources/production.yaml`` / ``resources/production.json`` (**28 verified Track 1 POD & Track 2 Fine Print House / Oregon & PNW vendors**, 7 archival paper specs, 6 prepress physics laws, and 4 calibration kits), typed loader :mod:`geometor.press.production`, ``press vendors`` CLI subcommand, published handbook ``docsrc/production/index.rst``, and chronicle log ``docsrc/log/26.339-two-track-production-and-calibration.rst``.
+- **added**: Modular **4-Kit Print Calibration Suite** generator (:mod:`geometor.press.calibration` & ``press calibrate`` CLI with configurable ``CalibrationStyle`` font/palette overrides) producing 8 press-ready files in ``editions/calibration/`` (Kit 1 16pp Book Interior, Kit 2 Cover + 100% K Foil Mask, Kit 3 Tarot & 5"×7" Black-Stock White/Foil Cards + Separation Masks, and Kit 4 18"×24" Poster + pixel-verified 300 DPI 3-channel Prodigi ``ART-FOIL`` PNG).
+- **changed**: Streamlined public Editions & Formats showcase in ``docsrc/manifest/index.rst`` and moved the internal stage readiness ledger into ``ROADMAP.md``; mirrored ``market.{yaml,json}`` and ``production.{yaml,json}`` into ``docsrc/_static/`` via ``docsrc/conf.py``.
+
 0.1.2 (2026-12-04)
 ------------------
 

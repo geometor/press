@@ -6,7 +6,15 @@ import argparse
 from pathlib import Path
 from typing import Sequence
 
+from .calibration import (
+    DEFAULT_CALIBRATION_DIR,
+    DEFAULT_CALIBRATION_STYLE,
+    CalibrationStyle,
+    build_all_calibration_kits,
+)
 from .census import DEFAULT_CENSUS_JSON, scan_workspace, write_census_json
+from .market import MarketAudit, load_market
+from .production import ProductionCatalog, load_production
 from .shelf import ShelfCatalog, load_shelf
 
 
@@ -66,6 +74,115 @@ def _print_products(catalog: ShelfCatalog, kind: str | None = None) -> None:
         print(f"{prod.kind:16s} | {entry.repo:16s} | {prod.title}")
 
 
+def _print_market_summary(audit: MarketAudit) -> None:
+    counts = audit.summary_counts()
+    print(f"GEOMETOR Press — Commercial Market Availability Audit ({audit.audit.date})")
+    print(f"Scope: {audit.audit.scope}")
+    print("-" * 78)
+    print(
+        f"Audited Entries: {counts['entries']} | "
+        f"Repositories: {counts['repositories']} | "
+        f"Bilingual In Print: {counts['bilingual_in_print']} | "
+        f"Guardrails: {counts['guardrails']}"
+    )
+    print("\nGo-to-Market Waves:")
+    for key, spec in audit.waves.items():
+        num = counts["waves"].get(key, 0)
+        print(f"  - {key:30s}: {num:2d} works  [{spec.title}]")
+    print("\nAvailability Tiers:")
+    for tier, num in sorted(counts["availability"].items()):
+        print(f"  - {tier:26s}: {num:2d} works")
+    print("\nCopyright Status (2026):")
+    for status, num in sorted(counts["copyright"].items()):
+        print(f"  - {status:30s}: {num:2d} works")
+
+
+def _print_market_entries(
+    audit: MarketAudit,
+    wave: str | None = None,
+    cluster: str | None = None,
+    availability: str | None = None,
+    copyright_status: str | None = None,
+) -> None:
+    entries = list(audit.entries)
+    if wave:
+        entries = [e for e in entries if e.wave == wave]
+    if cluster:
+        code = cluster.upper()
+        entries = [e for e in entries if e.cluster.upper() == code]
+    if availability:
+        entries = [e for e in entries if e.availability_tier == availability]
+    if copyright_status:
+        entries = [e for e in entries if e.copyright_status == copyright_status]
+
+    header = (
+        f"{'REPO':18s} | {'CL':2s} | {'WAVE':18s} | "
+        f"{'AVAILABILITY':22s} | {'RIGHTS':22s} | {'TITLE'}"
+    )
+    print(header)
+    print("-" * len(header))
+    for entry in entries:
+        print(
+            f"{entry.repo:18s} | {entry.cluster:2s} | {entry.wave[:18]:18s} | "
+            f"{entry.availability_tier:22s} | {entry.copyright_status[:22]:22s} | "
+            f"{entry.title[:46]}"
+        )
+
+
+def _print_production_summary(catalog: ProductionCatalog) -> None:
+    counts = catalog.summary_counts()
+    print(f"GEOMETOR Press — Two-Track Production & Vendor Catalog ({catalog.profile.date})")
+    print(f"Home Region: {catalog.profile.home_region}")
+    print("-" * 78)
+    print(
+        f"Vendors: {counts['vendors']} | "
+        f"Papers: {counts['papers']} | "
+        f"Prepress Laws: {counts['physics_laws']} | "
+        f"Calibration Kits: {counts['calibration_kits']}"
+    )
+    print(
+        f"White-on-Black: {counts['white_on_black']} | "
+        f"Metallic Foil: {counts['metallic_foil']} | "
+        f"Shopify Native: {counts['shopify_native']}"
+    )
+    print("\nBy Track:")
+    for track, num in sorted(counts["tracks"].items()):
+        print(f"  - {track:12s}: {num:2d} vendors")
+    print("\nBy Category:")
+    for cat, num in sorted(counts["categories"].items()):
+        print(f"  - {cat:16s}: {num:2d} vendors")
+
+
+def _print_vendors(
+    catalog: ProductionCatalog,
+    *,
+    category: str | None = None,
+    track: str | None = None,
+    region: str | None = None,
+    white_on_black: bool = False,
+    metallic_foil: bool = False,
+    shopify_native: bool = False,
+) -> None:
+    items = catalog.filter_vendors(
+        category=category,
+        track=track,
+        region=region,
+        white_on_black=white_on_black,
+        metallic_foil=metallic_foil,
+        shopify_native=shopify_native,
+    )
+    header = f"{'ID':26s} | {'CAT':13s} | {'TRK':4s} | {'MOQ':14s} | {'W/B':3s} | {'FOIL':4s} | {'NAME'}"
+    print(header)
+    print("-" * len(header))
+    for v in items:
+        wb = "yes" if v.white_on_black else "-"
+        fl = "yes" if v.metallic_foil else "-"
+        print(
+            f"{v.id[:26]:26s} | {v.category:13s} | {v.track:4s} | "
+            f"{v.moq[:14]:14s} | {wb:3s} | {fl:4s} | {v.name[:44]}"
+        )
+
+
 def build_parser() -> argparse.ArgumentParser:
     """Construct the argument parser for ``geometor-press``."""
     parser = argparse.ArgumentParser(
@@ -89,6 +206,122 @@ def build_parser() -> argparse.ArgumentParser:
         default=None,
         choices=["cards_collector", "cards_greeting", "poster", "app"],
         help="Filter by product kind.",
+    )
+
+    market_p = sub.add_parser(
+        "market",
+        help="Inspect the 2026 commercial book-market availability and rights audit.",
+    )
+    market_p.add_argument(
+        "--summary",
+        action="store_true",
+        help="Display aggregate counts across waves, availability tiers, and rights.",
+    )
+    market_p.add_argument(
+        "--wave",
+        default=None,
+        help="Filter by go-to-market wave key (e.g., wave_1_flagship).",
+    )
+    market_p.add_argument(
+        "--cluster",
+        default=None,
+        choices=["A", "B", "C", "D", "E", "a", "b", "c", "d", "e"],
+        help="Filter by research cluster (A-E).",
+    )
+    market_p.add_argument(
+        "--availability",
+        default=None,
+        help="Filter by availability tier (e.g., never_in_english, pod_scan_only).",
+    )
+    market_p.add_argument(
+        "--copyright",
+        default=None,
+        help="Filter by 2026 copyright status (e.g., public_domain_global, clearance_required).",
+    )
+
+    vendors_p = sub.add_parser(
+        "vendors",
+        help="Inspect Track 1 POD and Track 2 Fine Print House vendors across Books, Cards, Posters & Wall Graphics.",
+    )
+    vendors_p.add_argument(
+        "--summary",
+        action="store_true",
+        help="Display aggregate vendor, track, paper, and calibration kit counts.",
+    )
+    vendors_p.add_argument(
+        "--category",
+        default=None,
+        choices=["books", "cards", "posters", "wall_graphics", "fulfillment"],
+        help="Filter by product category.",
+    )
+    vendors_p.add_argument(
+        "--track",
+        default=None,
+        choices=["pod", "fine"],
+        help="Filter by production track (pod or fine).",
+    )
+    vendors_p.add_argument(
+        "--region",
+        default=None,
+        help="Filter by region (e.g., oregon, pnw, north_america, global).",
+    )
+    vendors_p.add_argument(
+        "--white-on-black",
+        action="store_true",
+        help="Show only vendors supporting white-on-black dark-ground printing.",
+    )
+    vendors_p.add_argument(
+        "--foil",
+        action="store_true",
+        help="Show only vendors supporting metallic foil or brushed-metal output.",
+    )
+    vendors_p.add_argument(
+        "--shopify",
+        action="store_true",
+        help="Show only vendors with native Shopify POD integration.",
+    )
+
+    cal_p = sub.add_parser(
+        "calibrate",
+        help="Generate the 4-Kit GEOMETOR Print Calibration Suite (Books, Cover/Foil, Cards, Poster/Prodigi ART-FOIL).",
+    )
+    cal_p.add_argument(
+        "--kit",
+        default="all",
+        choices=["all", "kit1", "kit2", "kit3", "kit4"],
+        help="Which calibration kit to build (default: all).",
+    )
+    cal_p.add_argument(
+        "--output-dir",
+        type=Path,
+        default=DEFAULT_CALIBRATION_DIR,
+        help="Destination directory for calibration PDFs and PNGs.",
+    )
+    cal_p.add_argument(
+        "--prodigi-dpi",
+        type=int,
+        default=300,
+        help="Resolution in DPI for the Kit 4 Prodigi ART-FOIL PNG (default: 300).",
+    )
+    cal_p.add_argument(
+        "--serif-font",
+        default=None,
+        help="Override CSS serif font stack when regenerating kits (e.g., '\"EB Garamond\", serif').",
+    )
+    cal_p.add_argument(
+        "--sans-font",
+        default=None,
+        help="Override CSS sans-serif font stack when regenerating kits.",
+    )
+    cal_p.add_argument(
+        "--mono-font",
+        default=None,
+        help="Override CSS monospace font stack when regenerating kits.",
+    )
+    cal_p.add_argument(
+        "--gold-accent",
+        default=None,
+        help="Override primary gold accent hex color (default: #e8b85a).",
     )
 
     census_p = sub.add_parser(
@@ -282,6 +515,64 @@ def run_cli(argv: Sequence[str] | None = None) -> int:
         records = scan_workspace(args.workspace)
         write_census_json(records, args.output)
         print(f"Scanned {len(records)} repositories -> {args.output}")
+        return 0
+
+    if command == "market":
+        audit = load_market()
+        if args.summary or not any(
+            (args.wave, args.cluster, args.availability, args.copyright)
+        ):
+            _print_market_summary(audit)
+        else:
+            _print_market_entries(
+                audit,
+                wave=args.wave,
+                cluster=args.cluster,
+                availability=args.availability,
+                copyright_status=args.copyright,
+            )
+        return 0
+
+    if command == "vendors":
+        prod_catalog = load_production()
+        if args.summary or not any(
+            (
+                args.category,
+                args.track,
+                args.region,
+                args.white_on_black,
+                args.foil,
+                args.shopify,
+            )
+        ):
+            _print_production_summary(prod_catalog)
+        else:
+            _print_vendors(
+                prod_catalog,
+                category=args.category,
+                track=args.track,
+                region=args.region,
+                white_on_black=args.white_on_black,
+                metallic_foil=args.foil,
+                shopify_native=args.shopify,
+            )
+        return 0
+
+    if command == "calibrate":
+        style = CalibrationStyle(
+            serif_font=args.serif_font or DEFAULT_CALIBRATION_STYLE.serif_font,
+            sans_font=args.sans_font or DEFAULT_CALIBRATION_STYLE.sans_font,
+            mono_font=args.mono_font or DEFAULT_CALIBRATION_STYLE.mono_font,
+            gold_accent=args.gold_accent or DEFAULT_CALIBRATION_STYLE.gold_accent,
+        )
+        files = build_all_calibration_kits(
+            args.output_dir,
+            kit=args.kit,
+            prodigi_dpi=args.prodigi_dpi,
+            style=style,
+        )
+        for f in files:
+            print(f"Calibration artifact created -> {f}")
         return 0
 
     if command == "coffee-table":

@@ -1,0 +1,20 @@
+:date: 2026-12-05
+:type: log
+:tags: geometor-press, market, rights, copyright, launch-waves, catalog
+
+=====================================================================
+2026 Commercial Book-Market Availability & Copyright Audit Captured
+=====================================================================
+
+Completed and encoded a comprehensive 2026 commercial book-market availability, pricing, bilingual-gap, and US/EU copyright audit across **49 gathered book and reference repositories** (**56 distinct work entries**) spanning ``geometor/`` and ``photon-platform/``.
+
+Highlights
+----------
+
+- **Canonical Machine-Readable Manifests**: Added ``resources/market.yaml`` and synchronized ``resources/market.json`` (also published into ``docsrc/_static/`` via ``docsrc/conf.py``), backed by typed frozen dataclasses in :mod:`geometor.press.market` (``load_market()``, ``sync_market_json()``) and the ``press market`` CLI subcommand (``--summary``, ``--wave``, ``--cluster``, ``--availability``, ``--copyright``).
+- **Massive Commercial White Space Confirmed**:
+  - **16 gathered works** have **never been published in complete commercial English print** (*Pacioli 1509 & 1494*, *Mascheroni 1797*, *Ceva 1678*, *Feuerbach 1822*, *Lemoine 1902*, *von Staudt 1847*, *Pasch 1882*, *Hero's 4 treatises*, *Ptolemy's Planisphaerium*, *Pappus Books III/V/VI/VIII*, *Euler E325*, *Piero della Francesca*, *Cusa's De Mathematicis Complementis*, *Engelbart 1962*, and *Hoenen 1954*).
+  - **18 Wave 1 Flagships** are **100% Public Domain worldwide** and already backed by substantial or live GEOMETOR codices—led by **Pacioli (1509)**, **Hilbert (1899)** (no Dover, Unger OOP, scan-only), **Mascheroni (1797)**, **Steiner (1833)** (Stark 1950 OOP at $95–$100+), **Ceva (1678)**, **Kepler** (*Mysterium* OOP + *Harmonices* $95 wall), **Dürer (1525)** (Strauss 1977 OOP at $250–$340+), **Feuerbach + Euler E325**, **Lemoine**, **von Staudt**, **Euclid's Data**, **Proclus**, **Menelaus**, **Hero**, **Ptolemy's Planisphaerium**, and **Pappus**.
+  - Only **3 of 56 works** have *any* bilingual original+English print edition available today.
+- **Critical Copyright Guardrails Codified**: Flagged **Hoenen (1954)** (d. Aug 1961 → EU © 2031, US URAA © Dec 31, 2049; pursue Gregorian & Biblical Press license), **Altshiller-Court (1952 2nd ed.)** (renewed 1980 → US © Dec 31, 2047; skip), and **Walter & Lao Russell** (*Home Study Course* actively enforced by USP at $300–$1,000), along with **13 translation-hygiene guardrails** separating safe global PD source texts from copyrighted modern translations.
+- **Published Reference**: Added :ref:`Commercial Market Availability & Rights Audit <press-market>` (``docsrc/market/index.rst``) to the header navigation and linked it from the Press homepage and Brand Strategy guide.

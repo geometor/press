@@ -1,0 +1,1445 @@
+# =============================================================================
+# GEOMETOR PRESS — Commercial Book-Market Availability & Rights Audit (2026)
+# Canonical machine-readable manifest of commercial print, bilingual, e-book,
+# secondary-market, and 2026 US/EU copyright status across gathered works.
+# Keep resources/market.json synchronized whenever this file is edited.
+# =============================================================================
+
+audit:
+  date: "2026-12-05"
+  baseline_year: 2026
+  us_pd_cutoff_year: 1930
+  scope: "49 gathered book & reference repositories (56 distinct work entries) across geometor/ and photon-platform/"
+  summary: >-
+    Commercial print, bilingual facing-page, e-book, POD/antiquarian, and 2026
+    US/EU copyright audit guiding GEOMETOR Press go-to-market launch waves.
+
+waves:
+  wave_1_flagship:
+    title: "Wave 1 — Immediate Launch Flagships"
+    subtitle: "Never in complete English or $95-$340+ OOP/academic vacuums, 100% global PD, substantial/live codices"
+  wave_2_refurbish:
+    title: "Wave 2 — Refurbishments, Price-Wall Breakers & Bilingual Anthologies"
+    subtitle: "Replace blurry POD scans, complete remaining world-firsts, and launch single-volume bilingual math codices"
+  wave_3_differentiate:
+    title: "Wave 3 — Crowded Flagships (Differentiation-Led)"
+    subtitle: "Active trade/design competition; win on bilingual facing-page, error-corrected vector SVGs, and EPUB 3"
+  wave_4_clearance_or_companion:
+    title: "Wave 4 — Rights Clearance, Original Visual Atlases & Hold/Skip"
+    subtitle: "Works requiring licensing/notice verification, in-copyright companion-only pivots, or copyright holds"
+
+clusters:
+  A:
+    title: "Classical Greek & Late Antique Geometry"
+    series: fontes
+  B:
+    title: "Medieval, Renaissance & Early Modern Geometry"
+    series: fontes
+  C:
+    title: "Philosophical, Epistemological & Axiomatic Foundations"
+    series: noetica
+  D:
+    title: "Modern Synthetic, Constructive & Triangle Geometry"
+    series: synthesis
+  E:
+    title: "Natura, Cosmogony, Modern Reference Works & Hypertext Classics"
+    series: natura
+
+entries:
+  # ===========================================================================
+  # CLUSTER A — Classical Greek & Late Antique Geometry
+  # ===========================================================================
+  - id: euclid-elements
+    org: geometor
+    repo: euclid
+    slug: heath
+    author: "Euclid of Alexandria (ed. T. L. Heath)"
+    title: "The Thirteen Books of Euclid's Elements"
+    year: "c. 300 BCE / 1926"
+    cluster: A
+    series: fontes
+    wave: wave_3_differentiate
+    availability_tier: widely_in_print
+    bilingual_in_print: true
+    bilingual_notes: "Fitzpatrick LaTeX POD only ($30-$48, 2-col); no fine/typeset trade bilingual Greek-English edition."
+    active_editions: >-
+      Green Lion Press $29.95 PB / $42.00 HC (no eBook, English-only);
+      Dover Heath 3-vol $45-$60 retail ($72-$90 list);
+      Kronecker Wallis €200 (~$215-$220) 13-book visual collector edition.
+    pod_or_used_market: "Very high Amazon POD scan clutter (Todhunter, Simson, Heath, Heiberg; $10-$45)."
+    copyright_status: public_domain_global
+    copyright_notes: "Ancient text, Heiberg (1883-1888, d. 1928), and Heath 2nd ed. (1926, d. 1940) are 100% PD worldwide."
+    do_not_reuse:
+      - "Densmore / Green Lion apparatus & redrawn diagrams (2002)"
+      - "Kronecker Wallis Books VII-XIII visual extensions"
+    market_gap: "Crowded in English-only; win via fine-press bilingual Heiberg Greek + Heath English + calibrated symbolic vector SVGs + DRM-free EPUB 3."
+    live_readiness: "1,643 RSTs · 1,438 folios · 1,671 SVGs · EPUB + Book I PDF built"
+
+  - id: euclid-data
+    org: geometor
+    repo: euclid
+    slug: data
+    author: "Euclid of Alexandria"
+    title: "Euclid's Data (Δεδομένα)"
+    year: "c. 300 BCE / 1896 / 1806"
+    cluster: A
+    series: fontes
+    wave: wave_1_flagship
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "No bilingual Greek-English print edition exists (Menge 1896 is Greek/Latin only)."
+    active_editions: >-
+      Taisbak (Museum Tusculanum Press, Denmark, 2003): ~$41-$51 HC + international shipping
+      (manual email checkout only); secondary US market $50-$70. Neither Dover nor Green Lion publishes it.
+    pod_or_used_market: "Simson (1806) and Menge (1896) raw scan PODs ($15-$50)."
+    copyright_status: public_domain_global
+    copyright_notes: "Ancient text, Simson (1756/1806, d. 1768), and Menge (1896, d. 1916) are 100% PD worldwide."
+    do_not_reuse:
+      - "Christian Marinus Taisbak translation & monograph (2003)"
+    market_gap: "Zero US trade paperback and zero bilingual Greek-English edition exist; immediate companion to Euclid's Elements."
+    live_readiness: "449 RSTs · Greek/English codex"
+
+  - id: apollonius-conics
+    org: geometor
+    repo: apollonius
+    slug: conics
+    author: "Apollonius of Perga"
+    title: "Treatise on Conic Sections (Books I-VII)"
+    year: "c. 200 BCE / 1896"
+    cluster: A
+    series: fontes
+    wave: wave_2_refurbish
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "No Greek-English print edition (Heiberg is Greek-Latin; Toomer V-VII is Arabic-English)."
+    active_editions: >-
+      Split market: Green Lion Press I-IV only ($25.95 PB / $42.00 HC, no eBook);
+      Springer Toomer V-VII (1990) is OOP ($150-$300+ used);
+      CUP reprint of Heath 1896 condensed paraphrase ($32-$65 PB). No Dover edition.
+    pod_or_used_market: "High POD scan clutter of Heath 1896 ($18-$35); Toomer V-VII used $150-$300+."
+    copyright_status: public_domain_global
+    copyright_notes: "Heiberg (1891-1893), Halley Latin (1710), and Heath (1896) are 100% PD worldwide."
+    do_not_reuse:
+      - "Taliaferro Books I-III (1939/1952)"
+      - "Michael N. Fried Book IV (2002) & Book VIII (2011)"
+      - "G. J. Toomer Books V-VII (1990)"
+    market_gap: "Fragmented market with no unified Books I-VII English set and zero Greek-English I-IV; exact symbolic conic rendering is a major upgrade."
+    live_readiness: "104 RSTs · 12 SVGs"
+
+  - id: archimedes-works
+    org: geometor
+    repo: archimedes
+    slug: works
+    author: "Archimedes of Syracuse"
+    title: "The Works of Archimedes & The Method"
+    year: "c. 250 BCE / 1897 / 1912"
+    cluster: A
+    series: fontes
+    wave: wave_3_differentiate
+    availability_tier: widely_in_print
+    bilingual_in_print: false
+    bilingual_notes: "No complete bilingual Greek-English print edition exists (Loeb Vol. II has brief selections only, ~$40-$50)."
+    active_editions: >-
+      Dover Heath ($20-$30 PB / $24.95 eBook, algebraic paraphrase);
+      CUP Reviel Netz modern translation Vol. 1 (2004) & Vol. 2 (2017) at $65-$75 PB / $125-$250+ HC per volume (series still incomplete).
+    pod_or_used_market: "High scan POD clutter of Heath (1897/1912) and Heiberg ($15-$40)."
+    copyright_status: public_domain_global
+    copyright_notes: "Heiberg Opera Omnia (1880-1915, d. 1928) and Heath (1897/1912, d. 1940) are 100% PD worldwide."
+    do_not_reuse:
+      - "Reviel Netz translations (CUP 2004, 2017)"
+      - "Ivor Thomas Loeb translations (1941)"
+    market_gap: "First complete bilingual Greek-English print + EPUB 3 edition bridging $25 Victorian Dover and $200/vol incomplete Netz."
+    live_readiness: "113 RSTs across 7 treatise books · 11 SVGs"
+
+  - id: heron-works
+    org: geometor
+    repo: heron
+    slug: metrica
+    author: "Hero (Heron) of Alexandria"
+    title: "Metrica, Dioptra, Definitiones & Catoptrica"
+    year: "c. 60 CE / 1900-1912"
+    cluster: A
+    series: fontes
+    wave: wave_1_flagship
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "No Greek-English or Latin-English editions exist (Teubner is Greek/Latin-German $150-$250/vol; Acerbi & Vitrac 2014 is Greek-French ~$75-$100)."
+    active_editions: >-
+      ZERO standalone commercial English print editions for any of the four treatises.
+      Metrica English exists only in Bruins (Brill 1964, OOP $500-$750+ used);
+      Dioptra only inside Lewis CUP monograph ($110-$130); Definitiones & Catoptrica have none at all.
+    pod_or_used_market: "Schöne/Heiberg Greek-German scan PODs ($20-$80) with zero English."
+    copyright_status: public_domain_global
+    copyright_notes: "Ancient texts, Moerbeke Latin, and Teubner editions (Schmidt 1900, Schöne 1903, Heiberg 1912) are 100% PD worldwide; fresh English required."
+    do_not_reuse:
+      - "E. M. Bruins (1964)"
+      - "M. J. T. Lewis (2001)"
+      - "G. R. Giardina (2003)"
+      - "Acerbi & Vitrac (2014)"
+    market_gap: "#1 Classical Blue Ocean — zero standalone commercial English competition across all four treatises."
+    live_readiness: "134 RSTs (Metrica 114, Dioptra/Definitiones/Catoptrica 20) · 14 SVGs · Greek/English"
+
+  - id: menelaus-sphaerica
+    org: geometor
+    repo: menelaus
+    slug: sphaerica
+    author: "Menelaus of Alexandria"
+    title: "Sphaerica (Menelai Sphaericorum Libri III)"
+    year: "c. 100 CE / 1758"
+    cluster: A
+    series: fontes
+    wave: wave_1_flagship
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "No Latin-English print edition exists (Rashed & Papadopoulos is Arabic-English at $250-$300)."
+    active_editions: >-
+      Sole English print book is De Gruyter Rashed & Papadopoulos (2017) at $250-$300 HC (€229-€249);
+      zero affordable (<$100) English print editions exist.
+    pod_or_used_market: "Halley 1758 Oxford Latin scan PODs ($15-$40) with blurry spherical plates and zero English."
+    copyright_status: public_domain_global
+    copyright_notes: "Ancient text and Edmond Halley's 1758 Oxford Latin edition (d. 1742) are 100% PD worldwide; fresh English required."
+    do_not_reuse:
+      - "Rashed & Papadopoulos (De Gruyter 2017)"
+      - "Sidoli & Kusuba scholarly articles"
+    market_gap: "Total commercial vacuum under $100; clean 3D-projected vector spherical SVGs + Halley Latin/English own the category."
+    live_readiness: "155 RSTs · 10 SVGs · Latin/English"
+
+  - id: nicomachus-arithmetica
+    org: geometor
+    repo: nicomachus
+    slug: introductio_arithmetica
+    author: "Nicomachus of Gerasa"
+    title: "Introduction to Arithmetic (Introductio Arithmetica)"
+    year: "c. 100 CE / 1866 / 1926"
+    cluster: A
+    series: fontes
+    wave: wave_2_refurbish
+    availability_tier: pod_scan_only
+    bilingual_in_print: false
+    bilingual_notes: "No bilingual Greek-English edition in print (Hoche 1866 is Greek-only, $30-$90+)."
+    active_editions: >-
+      One narrow small-press trade PB (New Chartres Press, D'Ooge 1926, ~$19.99-$30.00, English-only);
+      original 1926 Univ. of Michigan hardcover is OOP ($40-$150+ used); used Great Books Vol. 11 ($10-$25).
+    pod_or_used_market: "Heavy Amazon POD scan clutter of D'Ooge (1926) and Hoche (1866) ($15-$35)."
+    copyright_status: public_domain_global
+    copyright_notes: "Hoche (1866, d. 1906) and D'Ooge translation (1926, D'Ooge d. 1915) are PD worldwide; omit Frank E. Robbins's 1926 essays in EU/UK until 2034 (d. 1963)."
+    do_not_reuse:
+      - "Frank E. Robbins 1926 introductory essays (EU/UK copyright until Jan 1, 2034)"
+    market_gap: "Zero bilingual Greek-English edition and zero illustrated figurate-number visual codex."
+    live_readiness: "243 RSTs · Greek/English codex"
+
+  - id: ptolemy-almagest
+    org: geometor
+    repo: ptolemy
+    slug: almagest_geometry
+    author: "Claudius Ptolemy"
+    title: "The Almagest (Syntaxis Mathematica)"
+    year: "c. 150 CE / 1898"
+    cluster: A
+    series: fontes
+    wave: wave_2_refurbish
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "No bilingual Greek-English print edition exists."
+    active_editions: >-
+      Princeton Univ. Press Toomer complete paperback has risen to $110-$172.50+ with NO official eBook;
+      Green Lion Press ($23.95 PB, no eBook) offers abridged classroom selections only.
+    pod_or_used_market: "Heiberg Greek scans ($20-$45); used Great Books Taliaferro ($10-$25)."
+    copyright_status: public_domain_global
+    copyright_notes: "Heiberg Greek critical edition (1898-1903, d. 1928) is 100% PD worldwide; fresh English translation required (Toomer 1984 and Taliaferro 1952 remain copyrighted)."
+    do_not_reuse:
+      - "G. J. Toomer translation (1984/1998)"
+      - "R. Catesby Taliaferro translation (1952)"
+      - "Bruce M. Perry / Green Lion selections"
+    market_gap: "Complete English paperback costs $110-$172+ with no official eBook and no Greek-English; high value in bilingual Book I chord/spherical geometry."
+    live_readiness: "87 RSTs (Book I geometry) · Greek/English"
+
+  - id: ptolemy-planisphaerium
+    org: geometor
+    repo: ptolemy
+    slug: planisphaerium
+    author: "Claudius Ptolemy"
+    title: "Planisphaerium (Geometry of the Astrolabe)"
+    year: "c. 150 CE / 1143 / 1907"
+    cluster: A
+    series: fontes
+    wave: wave_1_flagship
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "Zero standalone Latin-English or Arabic-English print books exist anywhere."
+    active_editions: >-
+      ZERO standalone English print books. Sole modern English translation is an academic journal article
+      (Sidoli & Berggren, SCIAMVS Vol. 8, 2007, back issue $30-$60); Heiberg 1907 Teubner is $100-$180+.
+    pod_or_used_market: "Occasional Heiberg (1907) or Commandino (1558) Latin scan PODs ($20-$45), zero English."
+    copyright_status: public_domain_global
+    copyright_notes: "Hermann of Carinthia Latin (1143), Commandino (1558), and Heiberg (1907, d. 1928) are 100% PD worldwide; fresh English required."
+    do_not_reuse:
+      - "Sidoli & Berggren (SCIAMVS 2007)"
+      - "Kunitzsch & Lorch (1994)"
+    market_gap: "#2 Classical Blue Ocean — foundational treatise of stereographic projection with zero standalone commercial books."
+    live_readiness: "82 RSTs · Latin/English codex"
+
+  - id: pappus-synagoge
+    org: geometor
+    repo: pappus
+    slug: synagoge
+    author: "Pappus of Alexandria"
+    title: "Mathematical Collection (Synagoge, Books III, IV, V, VII, VIII)"
+    year: "c. 340 CE / 1876-1878"
+    cluster: A
+    series: fontes
+    wave: wave_1_flagship
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "No commercial Greek-English print edition exists (Hultsch 1876-1878 is Greek-Latin)."
+    active_editions: >-
+      Only Books 4 and 7 exist as commercial English print books:
+      Springer Book 4 (Sefrin-Weis 2010, $90-$160) and Springer Book 7 (Jones 1986, OOP $160-$270+).
+      Books III, V, VI, and VIII have ZERO commercial print editions in English (only free CrossWorks PDFs by John B. Little).
+    pod_or_used_market: "Hultsch 1876-1878 Greek-Latin scan PODs ($15-$45/vol); Ver Eecke 1933 complete French antiquarian."
+    copyright_status: public_domain_global
+    copyright_notes: "Hultsch Greek-Latin edition (1876-1878, d. 1906) is 100% PD worldwide; translate strictly from Hultsch (NOT Ver Eecke 1933 French, which is US copyrighted until Jan 1, 2029 and EU until 2030!)."
+    do_not_reuse:
+      - "Paul Ver Eecke French translation (1933 — US copyright until 2029, EU 2030)"
+      - "Alexander Jones Book 7 (1986)"
+      - "Heike Sefrin-Weis Book 4 (2010)"
+      - "John B. Little CrossWorks PDFs (2023-2025)"
+    market_gap: "#3 Classical Blue Ocean — no unified English print set; Books III, V, VI, VIII have zero commercial print competition."
+    live_readiness: "186 RSTs · 18 SVGs · Greek/English"
+
+  # ===========================================================================
+  # CLUSTER B — Medieval, Renaissance & Early Modern Geometry
+  # ===========================================================================
+  - id: fibonacci-liber-abaci
+    org: geometor
+    repo: fibonacci
+    slug: liber_abbaci
+    author: "Leonardo Pisano (Fibonacci)"
+    title: "Liber Abaci (The Book of Calculation)"
+    year: "1202 / 1228 / 1857"
+    cluster: B
+    series: fontes
+    wave: wave_2_refurbish
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "No bilingual Latin-English edition exists."
+    active_editions: >-
+      Springer Sigler (2002/2003, English-only): $67-$110 PB / $100-$150+ HC / ~$99 eBook;
+      Olschki Giusti & d'Alessandro critical Latin (2020): €345 (~$300-$375).
+    pod_or_used_market: "Boncompagni (1857) Latin scan PODs ($20-$45)."
+    copyright_status: public_domain_global
+    copyright_notes: "1202/1228 Latin and Boncompagni (1857) are 100% PD worldwide; fresh English required."
+    do_not_reuse:
+      - "Laurence E. Sigler translation (Springer 2002)"
+      - "Giusti & d'Alessandro critical edition (Olschki 2020)"
+    market_gap: "Affordable illustrated/bilingual geometric & number-theory edition breaking Springer's $67-$150+ academic price wall."
+    live_readiness: "10 RSTs · Latin/English"
+
+  - id: fibonacci-practica-geometriae
+    org: geometor
+    repo: fibonacci
+    slug: practica_geometriae
+    author: "Leonardo Pisano (Fibonacci)"
+    title: "Practica Geometriae (Practice of Geometry)"
+    year: "1220 / 1862"
+    cluster: B
+    series: fontes
+    wave: wave_2_refurbish
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "No bilingual Latin-English edition exists."
+    active_editions: >-
+      Springer Barnabas Hughes (2008/2010, English-only): $129-$160 HC / $141-$160 softcover.
+    pod_or_used_market: "Boncompagni (1862) Latin scan PODs ($20-$45); used Hughes $35-$65+."
+    copyright_status: public_domain_global
+    copyright_notes: "1220 Latin and Boncompagni (1862) are 100% PD worldwide; fresh English required."
+    do_not_reuse:
+      - "Barnabas Hughes translation (Springer 2008)"
+    market_gap: "Undercuts a $141-$160 monochrome softcover wall with bilingual Latin-English and crisp symbolic geometry figures."
+    live_readiness: "58 RSTs · Latin/English"
+
+  - id: cusa-docta-ignorantia
+    org: geometor
+    repo: cusa
+    slug: de_docta_ignorantia
+    author: "Nicholas of Cusa"
+    title: "De Docta Ignorantia (On Learned Ignorance)"
+    year: "1440"
+    cluster: B
+    series: fontes
+    wave: wave_3_differentiate
+    availability_tier: widely_in_print
+    bilingual_in_print: true
+    bilingual_notes: "Lux Patrum publishes a bilingual Latin-English edition ($29.98-$32.98, Hopkins trans.)."
+    active_editions: >-
+      Lux Patrum bilingual ($29.98-$32.98); Paulist Press Bond ($23-$33 PB);
+      Wipf & Stock / Angelico Press Heron ($21-$30 PB/HC); Kindle ~$12.99.
+    pod_or_used_market: "Banning Press Hopkins hardcovers OOP ($50-$150+ used)."
+    copyright_status: public_domain_global
+    copyright_notes: "1440 Latin (1514 Paris / 1565 Basel Opera) is 100% PD worldwide; fresh English required."
+    do_not_reuse:
+      - "Germain Heron (1954)"
+      - "Jasper Hopkins (1981/1985)"
+      - "H. Lawrence Bond (1997)"
+    market_gap: "Crowded in theology, but zero editions treat Book I geometrically with calibrated infinite-circle/triangle diagrams; best paired with De Mathematicis Complementis."
+    live_readiness: "88 RSTs · 10 SVGs"
+
+  - id: cusa-mathematicis-complementis
+    org: geometor
+    repo: cusa
+    slug: de_mathematicis_complementis
+    author: "Nicholas of Cusa"
+    title: "De Mathematicis Complementis (Mathematical Complements)"
+    year: "1453"
+    cluster: B
+    series: fontes
+    wave: wave_2_refurbish
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "No Latin-English edition exists (only German Hofmann and French Nicolle editions)."
+    active_editions: >-
+      ZERO complete English translations exist anywhere (Jasper Hopkins translated only
+      the theological companion De theologicis complementis, NOT De mathematicis complementis).
+    pod_or_used_market: "None in English."
+    copyright_status: public_domain_global
+    copyright_notes: "1453-1454 Latin text (1514 Paris / 1565 Basel Opera) is 100% PD worldwide."
+    do_not_reuse: []
+    market_gap: "Tier-1 World First — zero English translations exist anywhere on Earth."
+    live_readiness: "18 RSTs · Latin/English"
+
+  - id: piero-quinque-corporibus
+    org: geometor
+    repo: piero
+    slug: quinque_corporibus
+    author: "Piero della Francesca"
+    title: "Libellus de Quinque Corporibus Regularibus (On the Five Regular Bodies)"
+    year: "c. 1482"
+    cluster: B
+    series: fontes
+    wave: wave_2_refurbish
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "No Latin-English edition exists."
+    active_editions: >-
+      ZERO standalone commercial English translation in print. Only analytical studies
+      (Margaret Daly Davis 1977 OOP $50-$150+; J. V. Field 2005) and Giunti 1995 limited Latin/Italian facsimile ($1,000+).
+    pod_or_used_market: "Giunti 1995 facsimile $1,000+; Davis 1977 $50-$150+."
+    copyright_status: public_domain_global
+    copyright_notes: "c. 1482 Latin MS (Vat. Urb. Lat. 632) and Mancini 1915 Latin edition are 100% PD worldwide."
+    do_not_reuse:
+      - "Giunti 1995 Italian commentary"
+      - "J. V. Field (Yale 2005)"
+    market_gap: "Tier-1 World First — Renaissance polyhedral masterwork by Piero della Francesca; pairs irresistibly with Pacioli's De Divina Proportione."
+    live_readiness: "2 RSTs (early stage) · Latin/English"
+
+  - id: pacioli-divina-proportione
+    org: geometor
+    repo: pacioli
+    slug: de_divina_proportione
+    author: "Fra Luca Pacioli · Plates by Leonardo da Vinci"
+    title: "De Divina Proportione (On the Divine Proportion)"
+    year: "1509 / 1889"
+    cluster: B
+    series: fontes
+    wave: wave_1_flagship
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "No commercial Italian-English print edition exists (Winterberg 1889 is Italian-German)."
+    active_editions: >-
+      ZERO mainstream commercial English editions (neither Taschen nor Dover publishes one;
+      only an unofficial 2000 PDF circulates online). Stanley Morison's excerpt covers only the 23-letter Roman alphabet.
+    pod_or_used_market: >-
+      Deceptive English-titled CreateSpace PODs ($20-$35) are raw Italian-only 1509 scans;
+      Winterberg 1889 IT/DE PODs $20-$45; artisan Italian replicas $50-$350+.
+    copyright_status: public_domain_global
+    copyright_notes: "1509 Venice edition, Leonardo da Vinci's 60 woodcuts, and 1889 Winterberg transcription are 100% PD worldwide."
+    do_not_reuse:
+      - "Tennenbaum, Scialdone & Sanders unofficial English translation (2000-2001)"
+    market_gap: "#1 COMMERCIAL CROWN JEWEL — iconic Leonardo da Vinci polyhedra plates with huge art/design/math crossover demand and zero real commercial English print competition."
+    live_readiness: "686 RSTs · 318 folios · Italian/English · EPUB built"
+
+  - id: pacioli-summa-1494
+    org: geometor
+    repo: pacioli
+    slug: summa_1494
+    author: "Fra Luca Pacioli"
+    title: "Summa de Arithmetica, Geometria, Proportioni et Proportionalita (Geometry)"
+    year: "1494"
+    cluster: B
+    series: fontes
+    wave: wave_2_refurbish
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "No English or bilingual edition of the Geometry section exists."
+    active_editions: >-
+      ZERO English print editions of the full Summa or its Geometry section
+      (only the double-entry bookkeeping chapter has been translated into English, $10-$45).
+    pod_or_used_market: "Original 1494 printing achieved $1.215M at Christie's; Italian academic facsimile (1994) only."
+    copyright_status: public_domain_global
+    copyright_notes: "Original 1494 and 1523 Venice printings are 100% PD worldwide."
+    do_not_reuse: []
+    market_gap: "Tier-1 World First — Geometry book of the first printed encyclopedia of mathematics untranslated for 532 years."
+    live_readiness: "24 RSTs · Italian/English · EPUB built"
+
+  - id: durer-underweysung
+    org: geometor
+    repo: durer
+    slug: underweysung
+    author: "Albrecht Dürer"
+    title: "Underweysung der Messung (Instruction in Measurement)"
+    year: "1525 / 1538"
+    cluster: B
+    series: fontes
+    wave: wave_1_flagship
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "Strauss/Abaris 1977 bilingual facsimile+English hardcover is long OOP."
+    active_editions: >-
+      COMPLETELY OUT OF PRINT in English. Even Dover's Book III typography excerpt
+      (Of the Just Shaping of Letters) is out of print.
+    pod_or_used_market: "Walter Strauss / Abaris Books 1977 hardcover commands $250-$340+ used on AbeBooks; Dover excerpt $10-$25 used."
+    copyright_status: public_domain_global
+    copyright_notes: "1525 and 1538 German editions (plus 1532/1535 Latin & 1917 Nichol excerpt) are 100% PD worldwide; fresh English required."
+    do_not_reuse:
+      - "Walter L. Strauss translation & commentary (Abaris Books 1977)"
+    market_gap: "Major Crossover OOP Rescue — first printed polyhedral nets, spirals, conics, and Roman capitals trapped behind a $250-$340+ OOP price tag."
+    live_readiness: "112 RSTs · 176 folios · 11 SVGs · German/English"
+
+  - id: kepler-mysterium
+    org: geometor
+    repo: kepler
+    slug: mysterium_cosmographicum
+    author: "Johannes Kepler"
+    title: "Mysterium Cosmographicum (The Cosmographic Mystery)"
+    year: "1596 / 1621"
+    cluster: B
+    series: fontes
+    wave: wave_1_flagship
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "Duncan/Abaris 1981 bilingual Latin facsimile + English hardcover is OOP."
+    active_editions: "COMPLETELY OUT OF PRINT in English from all publishers."
+    pod_or_used_market: "Used Duncan/Abaris 1981 hardcovers sell for $40-$150+."
+    copyright_status: public_domain_global
+    copyright_notes: "1596 and 1621 Latin editions are 100% PD worldwide; fresh English required."
+    do_not_reuse:
+      - "A. M. Duncan & E. J. Aiton translation (Abaris Books 1981)"
+    market_gap: "Tier-1 OOP Rescue — Kepler's nested-Platonic-solids cosmology would become the sole in-print edition worldwide."
+    live_readiness: "103 RSTs · 194 folios · EPUB + Trilogy PDF built"
+
+  - id: kepler-snowflake
+    org: geometor
+    repo: kepler
+    slug: strena_sexangula
+    author: "Johannes Kepler"
+    title: "Strena seu de Nive Sexangula (The Six-Cornered Snowflake)"
+    year: "1611"
+    cluster: B
+    series: fontes
+    wave: wave_3_differentiate
+    availability_tier: widely_in_print
+    bilingual_in_print: true
+    bilingual_notes: "Both Paul Dry ($14.95 PB) and Oxford University Press ($33-$36 PB) are bilingual Latin-English."
+    active_editions: "Paul Dry Books (Bromberg 2010) $14.95 PB; OUP (Hardie 2014 reissue) $33-$36 PB."
+    pod_or_used_market: "Original 1966 OUP cloth hardcover is OOP."
+    copyright_status: public_domain_global
+    copyright_notes: "1611 Frankfurt Latin edition is 100% PD worldwide; fresh English required."
+    do_not_reuse:
+      - "Colin Hardie translation (OUP 1966)"
+      - "Jacques Bromberg translation (Paul Dry 2010)"
+    market_gap: "Low standalone urgency; bundle into a fine clothbound Hardcover Kepler Geometric Trilogy alongside OOP Mysterium and Harmonices Mundi."
+    live_readiness: "19 RSTs · 64 folios · EPUB + Trilogy PDF built"
+
+  - id: kepler-harmonices
+    org: geometor
+    repo: kepler
+    slug: harmonices_mundi
+    author: "Johannes Kepler"
+    title: "Harmonices Mundi (The Harmony of the World)"
+    year: "1619"
+    cluster: B
+    series: fontes
+    wave: wave_1_flagship
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "No bilingual Latin-English edition exists."
+    active_editions: >-
+      APS / Univ. of Pennsylvania Press (1997, full 5 books): $95.00 HC and $95.00 eBook (English-only, no PB);
+      Running Press / Prometheus ($6-$15) print Book V only, completely omitting Books I-II (star polyhedra & tilings).
+    pod_or_used_market: "Used APS 1997 copies trade for $45-$115+."
+    copyright_status: public_domain_global
+    copyright_notes: "1619 Linz Latin edition is 100% PD worldwide; fresh English required."
+    do_not_reuse:
+      - "Aiton, Duncan & Field translation (APS 1997)"
+      - "Charles Glenn Wallis Book V translation (1939)"
+    market_gap: "Massive geometry-specific gap — Books I-II (Kepler-Poinsot star polyhedra & plane tilings) are locked behind a $95 English-only academic wall."
+    live_readiness: "445 RSTs · 358 folios · EPUB + Trilogy PDF built"
+
+  - id: pascal-coniques
+    org: geometor
+    repo: pascal
+    slug: essay_coniques_1640
+    author: "Blaise Pascal"
+    title: "Essay pour les Coniques (Essay on Conics)"
+    year: "1640"
+    cluster: B
+    series: fontes
+    wave: wave_2_refurbish
+    availability_tier: pod_scan_only
+    bilingual_in_print: false
+    bilingual_notes: "No standalone print or bilingual French-English edition exists."
+    active_editions: "ZERO standalone print books; English text appears only as a brief snippet inside Dover's A Source Book in Mathematics ($23.99)."
+    pod_or_used_market: "Zero standalone print copies exist; only two 1640 broadsides survive worldwide."
+    copyright_status: public_domain_global
+    copyright_notes: "1640 Paris French broadside is 100% PD worldwide."
+    do_not_reuse: []
+    market_gap: "Fine-press bilingual keepsake monograph or Birth of Projective Geometry bundle paired with Desargues (undercutting Springer's $160 Desargues)."
+    live_readiness: "12 RSTs · 11 folios · 5 SVGs · French/English"
+
+  - id: ceva-de-lineis-rectis
+    org: geometor
+    repo: ceva
+    slug: de_lineis_rectis
+    author: "Giovanni Ceva"
+    title: "De Lineis Rectis Se Invicem Secantibus Statica Constructio"
+    year: "1678"
+    cluster: B
+    series: fontes
+    wave: wave_1_flagship
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "No bilingual Latin-English print book exists (only GEOMETOR's digital archive!)."
+    active_editions: "ZERO commercial English print editions in 348 years."
+    pod_or_used_market: "Kessinger/POD raw B&W Latin scans ($20-$35); original 1678 Milan printings fetch thousands."
+    copyright_status: public_domain_global
+    copyright_notes: "1678 Milan Latin edition and plates are 100% PD worldwide."
+    do_not_reuse: []
+    market_gap: "Tier-1 World-First Monopoly — GEOMETOR's digital codex already ranks as the primary English text online; immediate print + EPUB 3 quick win."
+    live_readiness: "332 RSTs · Latin/English codex"
+
+  - id: byrne-coloured-euclid
+    org: geometor
+    repo: byrne
+    slug: coloured_euclid
+    author: "Oliver Byrne"
+    title: "The First Six Books of the Elements of Euclid (Coloured Diagrams)"
+    year: "1847"
+    cluster: B
+    series: fontes
+    wave: wave_3_differentiate
+    availability_tier: widely_in_print
+    bilingual_in_print: false
+    bilingual_notes: "English original."
+    active_editions: >-
+      Taschen HC ($20-$40, $30 list); Art Meets Science color facsimile ($35-$55);
+      Kronecker Wallis 13-book extension (€200, ~$210-$220); Nicholas Rougeux (c82.net) web + posters. No Dover edition.
+    pod_or_used_market: "Taschen 2010 slipcased OOP ($50-$150+); 1847 Pickering originals $5,000-$30,000+."
+    copyright_status: public_domain_global
+    copyright_notes: "1847 William Pickering edition is 100% PD worldwide."
+    do_not_reuse:
+      - "Werner Oechslin Taschen commentary (2010)"
+      - "Nicholas Rougeux web/poster layouts"
+      - "Kronecker Wallis Books VII-XIII designs"
+    market_gap: "Do not sell a raw 1847 scan against $30 Taschen; differentiate via error-corrected symbolic SVG vector redraws + interactive EPUB 3."
+    live_readiness: "662 RSTs · 17 SVGs · EPUB + Quarto PDF built"
+
+  # ===========================================================================
+  # CLUSTER C — Philosophical, Epistemological & Axiomatic Foundations
+  # ===========================================================================
+  - id: plato-loci-mathematici
+    org: geometor
+    repo: plato
+    slug: loci_mathematici
+    author: "Plato of Athens"
+    title: "Loci Mathematici et Geometrici (Mathematical Dialogues)"
+    year: "c. 385-347 BCE"
+    cluster: C
+    series: noetica
+    wave: wave_2_refurbish
+    availability_tier: curated_anthology_gap
+    bilingual_in_print: false
+    bilingual_notes: "Bilingual Greek-English requires buying 6 separate Loeb volumes (~$180-$240+)."
+    active_editions: >-
+      Individual dialogues widely in print (Loeb $30-$45/vol; Hackett Complete $65-$90 English-only),
+      but ZERO single-volume bilingual Greek-English mathematical-loci codices exist.
+    pod_or_used_market: "Brumbaugh Plato's Mathematical Imagination is OOP ($50-$200+)."
+    copyright_status: public_domain_global
+    copyright_notes: "Burnet Oxford Classical Text Greek (1900-1907, d. 1928) and Jowett (d. 1893) / fresh GEOMETOR English are 100% PD worldwide."
+    do_not_reuse:
+      - "Hackett Cooper/Hutchinson translations (1997)"
+      - "Modern revised Loeb translations (e.g. Emlyn-Jones & Preddy 2013)"
+    market_gap: "First curated single-volume bilingual Greek-English Plato mathematical codex with synchronized exact SVG diagrams."
+    live_readiness: "71 RSTs across 5 dialogue books · 6 SVGs · Greek/English"
+
+  - id: aristotle-loci-geometrici
+    org: geometor
+    repo: aristotle
+    slug: loci_geometrici
+    author: "Aristotle of Stagira"
+    title: "Mathematical & Demonstrative Works (Organon, Posterior Analytics, Physics, De Anima, Metaphysics)"
+    year: "c. 335 BCE / 1831"
+    cluster: C
+    series: noetica
+    wave: wave_2_refurbish
+    availability_tier: curated_anthology_gap
+    bilingual_in_print: false
+    bilingual_notes: "Bilingual Greek-English requires buying ~6 separate Loeb volumes (~$120-$220)."
+    active_editions: >-
+      Heath's Mathematics in Aristotle (1949) via Routledge Library Editions ($43-$58 PB / $175-$210 HC, English-only);
+      Princeton Revised Oxford Complete Works ($120-$130 HC, English-only); zero single-volume bilingual math anthology.
+    pod_or_used_market: "Apostle 1952 OOP ($15-$50+); vintage OUP Heath $30-$95+."
+    copyright_status: public_domain_global
+    copyright_notes: "Bekker 1831 Greek + fresh GEOMETOR English are 100% PD worldwide. WARNING: Heath (1949) is US URAA copyrighted until Jan 1, 2045; W. D. Ross (d. 1971) is EU/UK copyrighted until Jan 1, 2042."
+    do_not_reuse:
+      - "Sir Thomas Heath Mathematics in Aristotle (1949 — US URAA copyright until 2045)"
+      - "W. D. Ross Oxford translations (EU/UK copyright until 2042)"
+      - "Jonathan Barnes Revised Oxford Translation (1984)"
+    market_gap: "First single-volume bilingual Greek-English mathematical Aristotle codex with calibrated geometric figures."
+    live_readiness: "275 RSTs across 5 books · 5 EPUBs built · Greek/English"
+
+  - id: proclus-in-euclidem
+    org: geometor
+    repo: proclus
+    slug: in_euclidem
+    author: "Proclus Diadochus"
+    title: "Commentary on the First Book of Euclid's Elements"
+    year: "c. 470 CE / 1873"
+    cluster: C
+    series: noetica
+    wave: wave_1_flagship
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "NO bilingual Greek-English edition exists anywhere on Earth."
+    active_editions: >-
+      Princeton Univ. Press Glenn Morrow (1970/1992): $45-$60 PB / $57.99 Kindle (English-only);
+      Prometheus Trust Thomas Taylor (1792): £30-£40 (~$35-$50 HC, archaic English-only);
+      Georg Olms Friedlein Greek: $90-$150+ HC (Greek-only).
+    pod_or_used_market: "Taylor 1792 and Friedlein 1873 POD scans."
+    copyright_status: public_domain_global
+    copyright_notes: "Friedlein 1873 Teubner Greek and Taylor 1792 English (or fresh GEOMETOR English) are 100% PD worldwide."
+    do_not_reuse:
+      - "Glenn R. Morrow translation (1970 — US copyright until 2065, EU 2043)"
+      - "Ian Mueller foreword (1992)"
+    market_gap: "First-ever bilingual Greek-English Proclus undercutting Princeton's $58 English-only paperback/Kindle with exact Book I diagrams."
+    live_readiness: "338 RSTs · Greek/English codex"
+
+  - id: aquinas-scientia-mathematica
+    org: geometor
+    repo: aquinas
+    slug: scientia_mathematica
+    author: "St. Thomas Aquinas, O.P."
+    title: "De Scientia Mathematica et Materia Intelligibili (Mathematical & Speculative Science Writings)"
+    year: "1256-1273"
+    cluster: C
+    series: noetica
+    wave: wave_2_refurbish
+    availability_tier: curated_anthology_gap
+    bilingual_in_print: false
+    bilingual_notes: "Bilingual Latin-English requires buying $300+ of multi-volume Aquinas Institute Opera Omnia hardcovers ($40-$60/vol)."
+    active_editions: >-
+      PIMS Maurer The Division and Methods of the Sciences ($13.50 PB, English-only);
+      Aquinas Institute multi-volume bilingual hardcovers ($40-$60/vol, $300+ across treatises);
+      Dumb Ox Posterior Analytics ($80-$116 HC). No single-volume bilingual math-epistemology codex exists.
+    pod_or_used_market: "Abundant secondhand single volumes."
+    copyright_status: public_domain_global
+    copyright_notes: "13th-c. Latin (Parma/Vivès/older Marietti) + fresh GEOMETOR English are 100% PD worldwide."
+    do_not_reuse:
+      - "Armand Maurer translation (1986, d. 2008)"
+      - "Leonine Commission Vol. 50 critical text (1992)"
+      - "Berquist & Aquinas Institute modern English translations"
+    market_gap: "First curated single-volume bilingual Latin-English mathematical epistemology anthology."
+    live_readiness: "160 RSTs across 6 books · Latin/English"
+
+  - id: staudt-geometrie-der-lage
+    org: geometor
+    repo: staudt
+    slug: geometrie_der_lage
+    author: "Karl Georg Christian von Staudt"
+    title: "Geometrie der Lage (1847) & Beiträge zur Geometrie der Lage (1857)"
+    year: "1847 / 1857"
+    cluster: C
+    series: noetica
+    wave: wave_1_flagship
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "NEVER published in English in any format."
+    active_editions: "ZERO English editions have ever been commercially published; zero modern typeset German editions in print."
+    pod_or_used_market: "German scan PODs only ($15-$35)."
+    copyright_status: public_domain_global
+    copyright_notes: "100% PD worldwide (von Staudt d. 1867)."
+    do_not_reuse: []
+    market_gap: "Blue-Ocean World First — first commercial English & bilingual German-English edition, adding exact projective diagrams absent from the 1847 original."
+    live_readiness: "130 RSTs (115 + 15) · 236 folios · 8 SVGs · German/English"
+
+  - id: klein-erlangen-famous
+    org: geometor
+    repo: klein
+    slug: erlangen_program
+    author: "Felix Klein"
+    title: "The Erlangen Program (1872) & Famous Problems of Elementary Geometry (1895)"
+    year: "1872 / 1895"
+    cluster: C
+    series: noetica
+    wave: wave_2_refurbish
+    availability_tier: curated_anthology_gap
+    bilingual_in_print: false
+    bilingual_notes: "No bilingual German-English print edition exists for either work."
+    active_editions: >-
+      Erlangen Program: David E. Rowe (Birkhäuser, May 2025) $89.99 HC (English-only);
+      Famous Problems: Dover ($10-$15 PB / $49.99 HC) & AMS Chelsea omnibus ($70-$75 HC, English-only).
+    pod_or_used_market: "Abundant used Dover paperbacks."
+    copyright_status: public_domain_global
+    copyright_notes: "1872/1895 German (Klein d. 1925), Haskell (1893, d. 1948), and Beman & Smith (1897, d. 1922/1944) are 100% PD worldwide."
+    do_not_reuse:
+      - "David E. Rowe translation & commentary (Birkhäuser May 2025)"
+    market_gap: "Affordable bilingual German-English paired volume undercutting Rowe's $89.99 English-only hardcover with exact geometric SVG figures."
+    live_readiness: "150 RSTs (95 + 55) · German/English"
+
+  - id: pasch-vorlesungen
+    org: geometor
+    repo: pasch
+    slug: vorlesungen_1882
+    author: "Moritz Pasch"
+    title: "Vorlesungen über neuere Geometrie (Lectures on Modern Geometry)"
+    year: "1882 / 1926"
+    cluster: C
+    series: noetica
+    wave: wave_2_refurbish
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "NEVER published in English."
+    active_editions: >-
+      ZERO English editions of Vorlesungen über neuere Geometrie have ever been published
+      (Springer Pollard 2010 at $159 translates later 1917-1926 methodological papers, NOT the 1882 book).
+      German Springer Book Archives softcover POD is €64.99 (~$70).
+    pod_or_used_market: "German scan PODs ($20-$35)."
+    copyright_status: public_domain_global
+    copyright_notes: "100% PD worldwide for both 1882 1st ed. (Pasch d. 1930) and 1926 2nd ed. with Max Dehn's appendix (Dehn d. 1952 -> EU PD Jan 1, 2023)."
+    do_not_reuse:
+      - "Stephen Pollard Essays translations (Springer 2010)"
+    market_gap: "Blue-Ocean World First — foundational work of modern axiomatic order geometry unavailable in English 144 years after publication."
+    live_readiness: "10 RSTs (early stage) · 5 SVGs · German/English"
+
+  - id: bertrand-russell-geometry
+    org: geometor
+    repo: bertrand-russell
+    slug: foundations_of_geometry
+    author: "Bertrand Russell"
+    title: "An Essay on the Foundations of Geometry (1897) & The Principles of Mathematics (1903)"
+    year: "1897 / 1903"
+    cluster: C
+    series: noetica
+    wave: wave_4_clearance_or_companion
+    availability_tier: widely_in_print
+    bilingual_in_print: false
+    bilingual_notes: "English original."
+    active_editions: >-
+      Routledge Classics: Essay $28-$34 PB (~$170 HC); Principles $33-$35 PB (~$165+ HC);
+      Cosimo Classics $10-$20; Dover Essay is OOP.
+    pod_or_used_market: "Used editions abundant ($10-$40)."
+    copyright_status: public_domain_us_only
+    copyright_notes: "Pre-1931 1st editions are US PD (avoid 1937/38 2nd ed. Intro, US copyright until 2033), BUT UK/EU copyright runs through Dec 31, 2040 (Russell d. Feb 2, 1970)."
+    do_not_reuse:
+      - "1937/1938 Second Edition Introduction to Principles of Mathematics"
+      - "Michael Potter 2022 Routledge foreword"
+    market_gap: "Low commercial urgency — cleanly kept in print by Routledge Classics and EU/UK-blocked until 2041."
+    live_readiness: "167 RSTs (92 + 75) · 9 SVGs"
+
+  - id: hilbert-grundlagen
+    org: geometor
+    repo: hilbert
+    slug: grundlagen
+    author: "David Hilbert"
+    title: "Grundlagen der Geometrie (Foundations of Geometry)"
+    year: "1899 / 1902"
+    cluster: C
+    series: noetica
+    wave: wave_1_flagship
+    availability_tier: pod_scan_only
+    bilingual_in_print: false
+    bilingual_notes: "NO bilingual German-English edition exists."
+    active_editions: >-
+      SHOCKING PRINT VACUUM: ZERO high-craft typeset English editions in print.
+      Dover does NOT publish Hilbert; Kronecker Wallis never printed it;
+      Open Court Leo Unger (1971) is OOP; Teubner 14th German ed. is OOP.
+    pod_or_used_market: "Only muddy Townsend (1902) POD scans ($10-$26); used Open Court Unger $10-$35; 1902 1st American ed. $150-$300+."
+    copyright_status: public_domain_global
+    copyright_notes: "Hilbert's 1st-7th German editions (1899-1930, d. 1943) and Townsend (1902, d. 1955) are 100% PD worldwide."
+    do_not_reuse:
+      - "Leo Unger translation (Open Court 1971 — US copyright until 2066)"
+      - "Paul Bernays revisions & supplements (8th-14th eds., EU copyright until 2047)"
+    market_gap: "Massive Sleeper Vacuum — iconic classic with no clean typeset print edition and no bilingual German-English edition anywhere."
+    live_readiness: "277 RSTs · 52 calibrated figures · German/English"
+
+  - id: poincare-science-hypothesis
+    org: geometor
+    repo: poincare
+    slug: science_and_hypothesis
+    author: "Henri Poincaré"
+    title: "La Science et l'Hypothèse (Science and Hypothesis)"
+    year: "1902 / 1905"
+    cluster: C
+    series: noetica
+    wave: wave_2_refurbish
+    availability_tier: curated_anthology_gap
+    bilingual_in_print: false
+    bilingual_notes: "NO bilingual French-English edition exists."
+    active_editions: >-
+      Bifurcated market: Dover (flawed 1905 Greenstreet trans.) $16.95 PB vs.
+      Bloomsbury Academic (2017/18 modern trans.) $58-$68 PB / $190-$212 HC / $53.05 eBook (English-only).
+    pod_or_used_market: "Abundant used Dover copies ($5-$25)."
+    copyright_status: public_domain_global
+    copyright_notes: "1902 French (d. 1912), Greenstreet (1905, d. 1930), and Halsted (1913, d. 1922) are 100% PD worldwide."
+    do_not_reuse:
+      - "Bloomsbury Frappier/Smith/Stump translation & notes (2017/2018)"
+    market_gap: "First bilingual French-English edition with a clean, geometrically faithful translation beating Bloomsbury's $58-$68 price."
+    live_readiness: "55 RSTs · 8 SVGs · French/English"
+
+  - id: hoenen-noetica-geometriae
+    org: geometor
+    repo: hoenen
+    slug: de_noetica_geometriae
+    author: "Petrus H. J. Hoenen, S.J."
+    title: "De Noetica Geometriae: Origine Theoriae Cognitionis"
+    year: "1954"
+    cluster: C
+    series: noetica
+    wave: wave_4_clearance_or_companion
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "No commercial print English or bilingual edition exists (only GEOMETOR's digital archive)."
+    active_editions: "ZERO commercial English or Latin editions in print."
+    pod_or_used_market: "1954 Analecta Gregoriana Vol. LXIII Latin softcovers trade secondhand in Europe for €15-€45 (~$16-$50+)."
+    copyright_status: clearance_required
+    copyright_notes: >-
+      COPYRIGHT BLOCKER (Hoenen died August 1961): Protected in Italy/Vatican/EU through Dec 31, 2031 (life + 70),
+      and automatically restored in the US under URAA (17 U.S.C. § 104A) through Dec 31, 2049 (95 years from 1954).
+      Must obtain formal English-translation / bilingual-reprint license from Gregorian & Biblical Press (gbpress.org) / Society of Jesus.
+    do_not_reuse:
+      - "Commercial sale prohibited without Gregorian & Biblical Press / Jesuit license before 2032 (EU) / 2050 (US)"
+    market_gap: "Total market vacuum and intellectual keystone of Bibliotheca Noetica — pursue formal academic/modest-royalty license from GBP."
+    live_readiness: "132 RSTs · 287 folios · Latin/English · EPUB built"
+
+  # ===========================================================================
+  # CLUSTER D — Modern Synthetic, Constructive & Triangle Geometry
+  # ===========================================================================
+  - id: euler-solutio-facilis
+    org: geometor
+    repo: euler
+    slug: solutio_facilis_1765
+    author: "Leonhard Euler"
+    title: "Solutio facilis problematum quorumdam geometricorum difficillimorum (E325)"
+    year: "1765 / 1767"
+    cluster: D
+    series: synthesis
+    wave: wave_1_flagship
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "Zero standalone print or bilingual Latin-English editions exist."
+    active_editions: "Sole commercial print appearance is Latin-only inside Opera Omnia Ser. I Vol. 26 (Birkhäuser, ~$170-$180)."
+    pod_or_used_market: "Zero standalone POD pamphlets; Opera Omnia Vol. 26 used $80-$150."
+    copyright_status: public_domain_global
+    copyright_notes: "100% PD worldwide (1767 St. Petersburg text; Euler d. 1783; avoid Speiser's 20th-c. Opera Omnia notes)."
+    do_not_reuse:
+      - "Andreas Speiser Opera Omnia editorial notes"
+    market_gap: "Founding paper of the Euler Line — unavailable standalone in English; ideal slim bilingual keepsake or paired volume with Feuerbach (1822)."
+    live_readiness: "23 RSTs · 24 folios · 9 SVGs · Latin/English"
+
+  - id: mascheroni-compasso
+    org: geometor
+    repo: mascheroni
+    slug: geometria_del_compasso
+    author: "Lorenzo Mascheroni"
+    title: "La Geometria del Compasso (The Geometry of the Compass)"
+    year: "1797 / 1901"
+    cluster: D
+    series: synthesis
+    wave: wave_1_flagship
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "NEVER published in complete English; no modern typeset Italian edition in print."
+    active_editions: >-
+      ZERO complete English print editions have ever been published
+      (Kostovskii 1961 is a separate Soviet proof pamphlet, OOP; Byrne 1877 is a different treatise).
+    pod_or_used_market: "Italian & French Carette scan PODs ($17-$38); antique Carette/Gruson copies $150-$300+."
+    copyright_status: public_domain_global
+    copyright_notes: "100% PD worldwide (Pavia 1797, d. 1800; Palermo 1901 Fazzari, d. 1935)."
+    do_not_reuse: []
+    market_gap: "Monumental Blue-Ocean Anchor Title — first-ever complete English & bilingual edition with crisp in-line vector compass arcs replacing unreadable 1797 foldouts."
+    live_readiness: "251 RSTs · 181 folios · 90 SVGs · Italian/English"
+
+  - id: feuerbach-1822
+    org: geometor
+    repo: feuerbach
+    slug: feuerbach_1822
+    author: "Karl Wilhelm Feuerbach"
+    title: "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks (Nine-Point Circle)"
+    year: "1822"
+    cluster: D
+    series: synthesis
+    wave: wave_1_flagship
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "NEVER published in complete English; no modern typeset standalone German edition."
+    active_editions: "ZERO standalone English editions (only a 7-page excerpt in Dover's A Source Book in Mathematics, $9-$25)."
+    pod_or_used_market: "Fraktur German scan PODs ($15-$30) with broken foldout plates and zero English."
+    copyright_status: public_domain_global
+    copyright_notes: "100% PD worldwide (1822 Nuremberg; Feuerbach d. 1834; Buzengeiger d. 1835)."
+    do_not_reuse: []
+    market_gap: "World-first complete bilingual German-English edition of the Nine-Point Circle treatise (~62 original pp.); extraordinary dual-codex pairing with Euler E325."
+    live_readiness: "127 RSTs · 96 folios · 17 SVGs · German/English"
+
+  - id: steiner-constructionen-1833
+    org: geometor
+    repo: steiner
+    slug: constructionen_1833
+    author: "Jakob Steiner"
+    title: "Die geometrischen Constructionen (Geometrical Constructions with a Straightedge & Fixed Circle)"
+    year: "1833"
+    cluster: D
+    series: synthesis
+    wave: wave_1_flagship
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "No bilingual German-English edition exists."
+    active_editions: "ZERO English editions in print (Marion Elizabeth Stark 1950 Scripta Mathematica translation is long OOP)."
+    pod_or_used_market: "Used Stark 1950 English hardcovers sell for $95-$100+; German Ostwald #60 scan PODs $20-$25."
+    copyright_status: public_domain_global
+    copyright_notes: "Steiner's 1833 Berlin German (d. 1863) is 100% PD worldwide. Fresh GEOMETOR English translation avoids Stark (1950), which is EU/UK copyrighted until Jan 1, 2053 (Stark d. 1982) with unverified US renewal."
+    do_not_reuse:
+      - "Marion Elizabeth Stark translation (1948/1950 — EU/UK copyright until 2053)"
+    market_gap: "Destroys a $100 OOP used monopoly; pairs naturally with Mascheroni (1797) as the Compass-Alone + Straightedge-Alone collector set."
+    live_readiness: "217 RSTs · 94 folios · 31 SVGs · German/English"
+
+  - id: petersen-methods-theories
+    org: geometor
+    repo: petersen
+    slug: methods_and_theories
+    author: "Julius Petersen"
+    title: "Methods and Theories for the Solution of Problems of Geometrical Constructions (410 Problems)"
+    year: "1866 / 1879"
+    cluster: D
+    series: synthesis
+    wave: wave_2_refurbish
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "No modern typeset standalone or bilingual edition exists."
+    active_editions: "OUT OF PRINT — even AMS Chelsea's String Figures and Other Monographs omnibus is OOP; never published by Dover."
+    pod_or_used_market: "Used Chelsea omnibus $15-$50; standalone 1879/1927 scan PODs $18-$40."
+    copyright_status: public_domain_global
+    copyright_notes: "1866 Danish (Petersen d. 1910) and 1879 Haagensen English are 100% US PD (and practically global PD; fresh/modernized English removes all ambiguity)."
+    do_not_reuse: []
+    market_gap: "Cult favorite among Olympiad trainers and geometers trapped in blurry $20 POD scans; crisp vector edition with cross-indexed 410 problems."
+    live_readiness: "88 RSTs · German/English"
+
+  - id: casey-sequel-to-euclid
+    org: geometor
+    repo: casey
+    slug: sequel_to_euclid
+    author: "John Casey, LL.D., F.R.S."
+    title: "A Sequel to the First Six Books of the Elements of Euclid"
+    year: "1888 / 1892"
+    cluster: D
+    series: synthesis
+    wave: wave_2_refurbish
+    availability_tier: pod_scan_only
+    bilingual_in_print: false
+    bilingual_notes: "English original."
+    active_editions: "ZERO real typeset print editions in print (no Dover, no AMS, and NOT even on Project Gutenberg — PG #21076 is Casey's Elements, not Sequel)."
+    pod_or_used_market: "Exclusively raw 1880s scan PODs ($15-$35 PB/HC)."
+    copyright_status: public_domain_global
+    copyright_notes: "5th edition (1888) is 100% PD worldwide (Casey d. Jan 3, 1891). 6th edition (1892) is 100% US PD (verify editor P. A. E. Dowling's death <1955 for EU)."
+    do_not_reuse: []
+    market_gap: "Beloved Victorian modern-geometry reference trapped solely in faded letterpress scans; first-ever clean typeset print & EPUB 3 edition."
+    live_readiness: "122 RSTs · 14 SVGs"
+
+  - id: lemoine-geometrographie
+    org: geometor
+    repo: lemoine
+    slug: geometrographie
+    author: "Émile Lemoine"
+    title: "La Géométrographie, ou Art des constructions géométriques"
+    year: "1892 / 1902"
+    cluster: D
+    series: synthesis
+    wave: wave_1_flagship
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "NEVER published in complete English; no modern typeset French edition."
+    active_editions: "ZERO commercial English book editions ever published."
+    pod_or_used_market: "French 1902 Collection Scientia scan PODs ($15-$30, ~84 pp.)."
+    copyright_status: public_domain_global
+    copyright_notes: "100% PD worldwide (1892/1902; Lemoine d. 1912)."
+    do_not_reuse: []
+    market_gap: "Fast-to-print (~84 pp.) world-first bilingual French-English edition; directly anchors GEOMETOR's own operational complexity calculus."
+    live_readiness: "141 RSTs · 9 SVGs · French/English"
+
+  - id: altshiller-court-college-geometry
+    org: geometor
+    repo: altshiller-court
+    slug: college_geometry
+    author: "Nathan Altshiller-Court"
+    title: "College Geometry: An Introduction to the Modern Geometry of the Triangle and the Circle"
+    year: "1925 / 1952"
+    cluster: D
+    series: synthesis
+    wave: wave_4_clearance_or_companion
+    availability_tier: widely_in_print
+    bilingual_in_print: false
+    bilingual_notes: "English original."
+    active_editions: "Dover Publications (2007 licensed reprint of 1952 2nd ed.): $35 list / $10-$25 retail PB / $10-$18 eBook."
+    pod_or_used_market: "Used Dover $8-$15; scattered 1925 1st ed. PODs."
+    copyright_status: clearance_required
+    copyright_notes: >-
+      DO NOT REPUBLISH 1952 2ND ED.: Confirmed on Dover copyright page — © 1952, renewed 1980 by Arnold Court ->
+      STILL UNDER US COPYRIGHT through Dec 31, 2047. Even the shorter 1925 1st ed. (US PD since 2021)
+      remains copyrighted in EU/UK/Canada until Jan 1, 2039 (author d. July 20, 1968).
+    do_not_reuse:
+      - "1952 Second Revised & Enlarged Edition (US copyright until Jan 1, 2048)"
+      - "1925 First Edition in EU/UK/Canada (copyright until Jan 1, 2039)"
+    market_gap: "Skip / reference only — market saturated by cheap licensed Dover 2nd ed. with severe US/EU copyright blocks."
+    live_readiness: "503 RSTs · 334 folios · 44 SVGs (internal reference)"
+
+  # ===========================================================================
+  # CLUSTER E — Natura, Cosmogony, Modern Reference Works & Hypertext Classics
+  # ===========================================================================
+  - id: thompson-growth-and-form
+    org: geometor
+    repo: thompson
+    slug: growth_and_form
+    author: "Sir D'Arcy Wentworth Thompson"
+    title: "On Growth and Form (1917 First Edition)"
+    year: "1917"
+    cluster: E
+    series: natura
+    wave: wave_2_refurbish
+    availability_tier: pod_scan_only
+    bilingual_in_print: false
+    bilingual_notes: "English original."
+    active_editions: >-
+      Dover 1942 2nd ed. unabridged ($40-$65 PB / $10-$21 eBook) and CUP Bonner 1961 abridgment ($18-$36 PB / $26 eBook);
+      ZERO curated modern editions of the 1917 First Edition exist.
+    pod_or_used_market: "1917 First Edition appears only as sloppy POD scans ($30-$45); 1917 original hardcovers $800-$2,700+."
+    copyright_status: public_domain_global
+    copyright_notes: "1917 First Edition is 100% US & UK/EU PD (d. June 21, 1948). WARNING: 1942 2nd edition additions remain US URAA-copyrighted until Jan 1, 2038."
+    do_not_reuse:
+      - "1942 Second Edition new text/figures (US copyright until Jan 1, 2038)"
+      - "Bonner 1961 abridgment apparatus & Stephen Jay Gould 1992 foreword"
+    market_gap: "Heirloom vector-redrawn edition of the 1917 1st Edition (the exact edition in our repo!) filling the void between Bonner's cut abridgment and Dover's murky 1,100-pp. brick."
+    live_readiness: "94 RSTs · 11 SVGs"
+
+  - id: hambidge-dynamic-symmetry
+    org: geometor
+    repo: hambidge
+    slug: dynamic_symmetry
+    author: "Jay Hambidge"
+    title: "The Elements of Dynamic Symmetry (1926) & Dynamic Symmetry: The Greek Vase (1920)"
+    year: "1919-1920 / 1926"
+    cluster: E
+    series: natura
+    wave: wave_2_refurbish
+    availability_tier: pod_scan_only
+    bilingual_in_print: false
+    bilingual_notes: "English original."
+    active_editions: "Dover Elements ($10-$16 PB / $7-$11 eBook, no hardcover); The Greek Vase has ZERO trade publisher edition."
+    pod_or_used_market: "The Greek Vase is POD-scan-only ($15-$25)."
+    copyright_status: public_domain_global
+    copyright_notes: "1919-1920 Diagonal, 1920 Greek Vase, and 1926 Elements are 100% US & Global PD (Hambidge d. 1924 -> global expired 1994; omit 1967 Dover front matter and Mary Hambidge's 1926 preface in EU until 2044)."
+    do_not_reuse:
+      - "Dover 1967 cover/front matter"
+      - "Mary Hambidge 1926 preface in EU/UK until Jan 1, 2044 (d. 1973)"
+    market_gap: "Unified clothbound hardcover + exact symbolic vector-SVG redraw of root rectangles and vase constructions."
+    live_readiness: "13 RSTs · 3 SVGs"
+
+  - id: engelbart-augment-3906
+    org: photon-platform
+    repo: engelbart
+    slug: augment_3906
+    author: "Douglas C. Engelbart"
+    title: "Augmenting Human Intellect: A Conceptual Framework (AFOSR-3223)"
+    year: "1962"
+    cluster: E
+    series: architectura
+    wave: wave_4_clearance_or_companion
+    availability_tier: never_in_english
+    bilingual_in_print: false
+    bilingual_notes: "English original."
+    active_editions: >-
+      ZERO standalone commercial print book, paperback, or Kindle edition exists anywhere.
+      Only an excerpt appears inside the OOP MIT Press anthology The New Media Reader (2003, $5-$45 used).
+    pod_or_used_market: "Free online scans (DTIC AD-289 565 / dougengelbart.org); zero standalone print editions."
+    copyright_status: clearance_required
+    copyright_notes: >-
+      LIKELY US PUBLIC DOMAIN as an unclassified 1962 SRI/USAF contractor report (verify absence of 1962 statutory copyright notice
+      and absence of 1990 renewal). Work strictly from the 1962 original archival scan (NOT Doug Engelbart Institute's copyrighted HTML),
+      and coordinate with DEI for partnership/authority.
+    do_not_reuse:
+      - "Doug Engelbart Institute modern HTML transcription & annotations"
+      - "MIT Press New Media Reader apparatus (2003)"
+    market_gap: "Category-creating landmark — one of computing's top 5 foundational texts with zero standalone print books anywhere."
+    live_readiness: "18 RSTs · Purple Number codex"
+
+  - id: seelig-fundamentals
+    org: geometor
+    repo: fundamentals
+    slug: topics
+    author: "Fred W. Seelig · GEOMETOR"
+    title: "Fundamentals of Constructive Geometry (F.1-F.55)"
+    year: "2026"
+    cluster: E
+    series: synthesis
+    wave: wave_4_clearance_or_companion
+    availability_tier: unpublished_archive
+    bilingual_in_print: false
+    bilingual_notes: "Original unpublished manuscript archive."
+    active_editions: "None — private geometric notebooks (353 manuscript folios) and 59 OpenDocument spreadsheets."
+    pod_or_used_market: "None."
+    copyright_status: clearance_required
+    copyright_notes: "Unpublished private manuscripts carry copyright (life + 70); confirm explicit permission from Fred W. Seelig / estate before commercial print sale."
+    do_not_reuse: []
+    market_gap: "Unique primary archival publication + 55-card foundational construction deck once estate rights are documented."
+    live_readiness: "166 RSTs · 353 folios · 55 SVGs"
+
+  - id: walter-russell-home-study
+    org: geometor
+    repo: walter-russell
+    slug: home_study_course
+    author: "Walter & Lao Russell"
+    title: "Home Study Course in Universal Law, Natural Science and Philosophy (Lessons 1-48)"
+    year: "1950-1952"
+    cluster: E
+    series: natura
+    wave: wave_4_clearance_or_companion
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "English original."
+    active_editions: "Exclusively direct from University of Science and Philosophy (philosophy.org): $300 standard 12-unit binder / $1,000 Collector's Edition; no authorized eBook."
+    pod_or_used_market: "Occasional used binders on eBay/AbeBooks."
+    copyright_status: in_copyright_companion_only
+    copyright_notes: >-
+      IN COPYRIGHT & ACTIVELY ENFORCED by University of Science and Philosophy (Walter d. 1963, Lao d. 1988; active DMCA/C&D enforcement).
+      Do NOT commercially publish the Home Study Course without a USP license.
+      Note: Walter Russell's earlier 1926 book The Universal One IS in the US public domain.
+    do_not_reuse:
+      - "Home Study Course (1950-1952 and revised editions) text & charts without USP license"
+    market_gap: "Publish Wave-Field Cosmogony strictly as an original independent geometric commentary, pitch USP on an authorized digital edition, or pivot to 1926 The Universal One."
+    live_readiness: "85 RSTs (75 + 10) · 519 folios · 8 SVGs"
+
+  - id: wildberger-divine-proportions
+    org: geometor
+    repo: wildberger
+    slug: topics
+    author: "Norman J. Wildberger"
+    title: "Divine Proportions: Rational Trigonometry to Universal Geometry"
+    year: "2005"
+    cluster: E
+    series: synthesis
+    wave: wave_4_clearance_or_companion
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "English original."
+    active_editions: "OUT OF PRINT from Wild Egg Books; NO complete commercial eBook or PDF exists."
+    pod_or_used_market: "Used 2005 hardcovers trade at $40-$60+."
+    copyright_status: in_copyright_companion_only
+    copyright_notes: "Living author (b. 1953 -> Life + 70). Book prose/figures are copyrighted; mathematical laws (quadrance, spread, Triple Quad Formula) are uncopyrightable facts."
+    do_not_reuse:
+      - "Wildberger 2005 book prose and figures without license"
+    market_gap: "Strong white space for an original GEOMETOR Press Rational Trigonometry Computational Handbook (SymPy + SVG proofs) or a licensed co-edition pitched to Wildberger."
+    live_readiness: "57 RSTs · 28 SVGs"
+
+  - id: kimberling-etc
+    org: geometor
+    repo: etc
+    slug: centers
+    author: "Clark Kimberling"
+    title: "Encyclopedia of Triangle Centers (ETC) & Triangle Centers and Central Triangles (1998)"
+    year: "1998 / ongoing"
+    cluster: E
+    series: synthesis
+    wave: wave_4_clearance_or_companion
+    availability_tier: online_only
+    bilingual_in_print: false
+    bilingual_notes: "Online web database (73,000+ centers)."
+    active_editions: "ZERO commercial print books of ETC exist today (1998 Congressus Numerantium Vol. 129 monograph is OOP/rare)."
+    pod_or_used_market: "1998 monograph rarely surfaces secondhand."
+    copyright_status: in_copyright_companion_only
+    copyright_notes: "Living author (b. 1942 -> Life + 70). ETC prose/notes are copyrighted; mathematical coordinates and center definitions are uncopyrightable facts."
+    do_not_reuse:
+      - "Kimberling's original ETC commentary prose verbatim"
+    market_gap: "Original illustrated GEOMETOR Visual Atlas of Classical Triangle Centers (X(1)-X(100)) & Classic 54 Collector Deck citing X(n) indices."
+    live_readiness: "64+ RSTs · 69,541 SVGs"
+
+  - id: gibert-ctc
+    org: geometor
+    repo: gibert
+    slug: catalog
+    author: "Bernard Gibert"
+    title: "Catalogue of Triangle Cubics (CTC)"
+    year: "2000 / ongoing"
+    cluster: E
+    series: synthesis
+    wave: wave_4_clearance_or_companion
+    availability_tier: online_only
+    bilingual_in_print: false
+    bilingual_notes: "Online web database (~1,090-1,300+ cubics)."
+    active_editions: "ZERO print books or commercial eBooks exist."
+    pod_or_used_market: "None."
+    copyright_status: in_copyright_companion_only
+    copyright_notes: "Modern web author (Life + 70); algebraic cubic equations and invariants are uncopyrightable facts."
+    do_not_reuse:
+      - "CTC site prose verbatim"
+    market_gap: "Original illustrated GEOMETOR Visual Atlas of Classical Triangle Cubics (K001-K050) referencing CTC IDs, or co-publishing invitation."
+    live_readiness: "12 RSTs · 12 SVGs"
+
+  - id: knott-fibonacci
+    org: geometor
+    repo: knott
+    slug: catalog
+    author: "Dr. Ron Knott"
+    title: "Fibonacci Numbers and the Golden Section"
+    year: "1996 / ongoing"
+    cluster: E
+    series: synthesis
+    wave: wave_4_clearance_or_companion
+    availability_tier: online_only
+    bilingual_in_print: false
+    bilingual_notes: "Educational website at University of Surrey."
+    active_editions: "ZERO standalone print books or commercial eBooks exist."
+    pod_or_used_market: "None."
+    copyright_status: in_copyright_companion_only
+    copyright_notes: "Modern web author (Life + 70); Fibonacci/Wythoff/base-phi identities are uncopyrightable facts."
+    do_not_reuse:
+      - "Knott website prose and layouts verbatim"
+    market_gap: "Original GEOMETOR Phigits, Golden Strings & Wythoff Geometry handbook + Rabbit Fractal poster."
+    live_readiness: "29 RSTs · 22 SVGs"
+
+  - id: nelson-hypertext
+    org: photon-platform
+    repo: nelson
+    slug: hypertext
+    author: "Theodor Holm Nelson"
+    title: "Literary Machines (1981/93.1) & Computer Lib / Dream Machines (1974/1987)"
+    year: "1974 / 1981 / 1993"
+    cluster: E
+    series: architectura
+    wave: wave_4_clearance_or_companion
+    availability_tier: oop_or_academic_wall
+    bilingual_in_print: false
+    bilingual_notes: "English original."
+    active_editions: >-
+      Literary Machines is completely OOP (no official eBook);
+      Computer Lib / Dream Machines available only via Nelson's limited 2013 direct reprint ($77.00 at computerlibbook.com).
+    pod_or_used_market: "Literary Machines used $30-$90 ($300-$800+ 1981 1st ed.); Computer Lib 1987 $25-$250+ / 1974 1st ed. $300-$2,000+."
+    copyright_status: in_copyright_companion_only
+    copyright_notes: "Living author (b. June 17, 1937), actively guarded; 1974 edition protected through Dec 31, 2069; 1981-93 Life + 70."
+    do_not_reuse:
+      - "Literary Machines and Computer Lib / Dream Machines text/layouts without Ted Nelson's direct license"
+    market_gap: "Original Hypertext & Xanalogical Concordance companion only, or direct licensing outreach to Ted Nelson."
+    live_readiness: "6 RSTs"
+
+  - id: huntley-divine-proportion
+    org: geometor
+    repo: huntley
+    slug: catalog
+    author: "H. E. Huntley"
+    title: "The Divine Proportion: A Study in Mathematical Beauty"
+    year: "1970"
+    cluster: E
+    series: synthesis
+    wave: wave_4_clearance_or_companion
+    availability_tier: widely_in_print
+    bilingual_in_print: false
+    bilingual_notes: "English original."
+    active_editions: "Dover Publications (1970 original commission): $12.99 PB / $7.99 eBook."
+    pod_or_used_market: "Abundant used copies ($8-$13)."
+    copyright_status: in_copyright_companion_only
+    copyright_notes: "Firmly in copyright: US 95-year term runs through Dec 31, 2065 (auto-renewed 1964-77); UK/EU through Dec 31, 2045 (d. 1975)."
+    do_not_reuse:
+      - "Huntley 1970 Dover prose and figures"
+    market_gap: "Saturated budget classic; reference/mathematical concordance only."
+    live_readiness: "1 RST (mathematical concordance)"
+
+  - id: livio-golden-ratio
+    org: geometor
+    repo: livio
+    slug: catalog
+    author: "Mario Livio"
+    title: "The Golden Ratio: The Story of Phi, the World's Most Astonishing Number"
+    year: "2002"
+    cluster: E
+    series: synthesis
+    wave: wave_4_clearance_or_companion
+    availability_tier: widely_in_print
+    bilingual_in_print: false
+    bilingual_notes: "English original."
+    active_editions: "Broadway Books / Crown: $20.00 PB list ($12-$20 retail) / ~$9.99 Kindle / Audible."
+    pod_or_used_market: "Used hardcovers $4-$20."
+    copyright_status: in_copyright_companion_only
+    copyright_notes: "Firmly in copyright (living author, b. 1945 -> Life + 70)."
+    do_not_reuse:
+      - "Livio 2002 prose and narrative"
+    market_gap: "Dominant popular-science bestseller; reference & myth-triage concordance only."
+    live_readiness: "1 RST (myth triage & concordance)"
+
+  - id: posamentier-golden-ratio
+    org: geometor
+    repo: posamentier
+    slug: catalog
+    author: "Alfred S. Posamentier & Ingmar Lehmann"
+    title: "The Glorious Golden Ratio"
+    year: "2011"
+    cluster: E
+    series: synthesis
+    wave: wave_4_clearance_or_companion
+    availability_tier: widely_in_print
+    bilingual_in_print: false
+    bilingual_notes: "English original."
+    active_editions: "Prometheus Books: ~$29.00 HC list ($8-$27 retail/used) / ~$10-$20 eBook."
+    pod_or_used_market: "Widely available secondhand ($8-$20)."
+    copyright_status: in_copyright_companion_only
+    copyright_notes: "Firmly in copyright (both authors living, b. 1942 & 1946 -> Life + 70)."
+    do_not_reuse:
+      - "Posamentier & Lehmann 2011 prose and diagrams"
+    market_gap: "Well-covered commercially; reference & exact-construction concordance only."
+    live_readiness: "38 RSTs (mathematical concordance) · 21 SVGs"
+
+copyright_guardrails:
+  - work: "Euclid's Elements"
+    safe_pd_source: "Heiberg (1883-1888) Greek + Heath (1926) English"
+    avoid_copyrighted: "Densmore/Green Lion apparatus (2002), Kronecker Wallis Books VII-XIII"
+  - work: "Apollonius's Conics"
+    safe_pd_source: "Heiberg (1891-1893) Greek + Halley (1710) Latin + Heath (1896)"
+    avoid_copyrighted: "Taliaferro (1939/1952), Fried (2002/2011), Toomer (1990)"
+  - work: "Ptolemy's Almagest & Planisphaerium"
+    safe_pd_source: "Heiberg (1898-1907) Greek/Latin + Hermann (1143) Latin"
+    avoid_copyrighted: "Taliaferro (1952), Toomer (1984/1998), Perry (Green Lion), Sidoli & Berggren (2007)"
+  - work: "Pappus's Synagoge"
+    safe_pd_source: "Hultsch (1876-1878) Greek/Latin"
+    avoid_copyrighted: "Ver Eecke 1933 French (US copyright until 2029, EU 2030), Jones (1986), Sefrin-Weis (2010), Little (2023-25)"
+  - work: "Nicomachus's Introduction to Arithmetic"
+    safe_pd_source: "Hoche (1866) Greek + D'Ooge (1926) English translation"
+    avoid_copyrighted: "Frank E. Robbins's 1926 introductory essays in EU/UK until Jan 1, 2034 (d. 1963)"
+  - work: "Aristotle's Mathematical Works"
+    safe_pd_source: "Bekker (1831) Greek + fresh GEOMETOR English"
+    avoid_copyrighted: "Heath's Mathematics in Aristotle (1949 — US URAA copyright until 2045), W. D. Ross (EU copyright until 2042)"
+  - work: "Proclus's Commentary on Euclid Book I"
+    safe_pd_source: "Friedlein (1873) Greek + Taylor (1792) or fresh GEOMETOR English"
+    avoid_copyrighted: "Glenn Morrow (1970 — US copyright until 2065, EU 2043)"
+  - work: "Aquinas's Speculative & Mathematical Writings"
+    safe_pd_source: "Parma / Vivès / older Marietti Latin + fresh GEOMETOR English"
+    avoid_copyrighted: "Armand Maurer (1986, d. 2008), 1992 Leonine Vol. 50 apparatus, Berquist / Aquinas Inst. English"
+  - work: "Hilbert's Grundlagen der Geometrie"
+    safe_pd_source: "1899-1930 German (1st-7th eds.) + Townsend (1902) or fresh English"
+    avoid_copyrighted: "Leo Unger (1971 — US copyright until 2066), Paul Bernays revisions (EU copyright until 2047)"
+  - work: "Steiner's Geometrische Constructionen (1833)"
+    safe_pd_source: "1833 Berlin German + fresh GEOMETOR English"
+    avoid_copyrighted: "Marion Elizabeth Stark (1948/1950 — EU/UK copyright until Jan 1, 2053, d. 1982)"
+  - work: "Renaissance & Early Modern Treatises"
+    safe_pd_source: "1494-1678 originals + Boncompagni (1857/1862) + Winterberg (1889)"
+    avoid_copyrighted: "Sigler (2002), Hughes (2008), Strauss (1977), Duncan (1981), Aiton/Duncan/Field (1997), Bromberg (2010), Tennenbaum (2000), Rowe (2025)"
+  - work: "D'Arcy W. Thompson's On Growth and Form"
+    safe_pd_source: "1917 First Edition (Cambridge)"
+    avoid_copyrighted: "1942 Second Edition (US URAA copyright until Jan 1, 2038), Bonner (1961), Gould foreword (1992)"
+  - work: "John Casey's A Sequel to Euclid"
+    safe_pd_source: "5th Edition (1888, global PD, Casey d. 1891)"
+    avoid_copyrighted: "Confirm P. A. E. Dowling's death year (<1955) before global distribution of 1892 6th ed."

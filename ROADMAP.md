@@ -33,3 +33,12 @@
 - **Two-Tier Sustainable Fulfillment**:
   - *Tier 1 (Always-In-Print Catalog)*: Zero-inventory print-on-demand via IngramSpark + direct storefront (LemonSqueezy / Gumroad / Lulu Direct + Prodigi/Printful giclée broadsides) on `geometor.com/press`—avoiding crowdfunding shipping bottlenecks while keeping every volume permanently available.
   - *Tier 2 (Numbered Collector Editions)*: Limited foil-stamped clothbound hardcovers and gilded card decks for flagship releases (*Hoenen Premiere*, *Polychrome Byrne*, *The Golden Deck*, *Kepler's Snowflake Gift Box*).
+
+## Internal Production Readiness Census (Shelf Reference)
+
+The canonical machine-readable readiness ledger lives in `resources/shelf.yaml` (mirrored to `resources/shelf.json`, queryable via `python -m geometor.press`), tracking:
+
+- **Stage 4 (Compiled Codices Ready for Packaging)**: `hoenen`, `euclid`, `elements`, `pacioli`, `divine`, `etc`, `altshiller-court`, `plato`, `casey`, `lemoine`, `knott`, `walter-russell`.
+- **Stage 3 (Substantial Codices in `docsrc/`)**: `fundamentals`, `bertrand-russell`, `wildberger`, `aristotle`, `hilbert`, `proclus`, `aquinas`, `codes`, `menelaus`, `pappus`, `phyllotaxis`.
+- **Stage 2 (Active Construction & Assembly)**: `byrne`, `heron`, `apollonius`, `archimedes`, `durer`, `thompson`, `poincare`, `staudt`, `fibonacci`, `nicomachus`, `feuerbach`, `petersen`.
+- **Stage 1 (Seeded Treatises, Core Engine & Sibling Imprints)**: `kepler`, `ptolemy`, `klein`, `ceva`, `trees`, `model`, `explorer`, `geometor.com`, `press`, `seer`, `seer_navigator`, `seer_sessions`, `phiarchitect/GOR-9`.

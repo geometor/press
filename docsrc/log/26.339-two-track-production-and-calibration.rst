@@ -1,0 +1,20 @@
+:date: 2026-12-05
+:type: log
+:tags: geometor-press, production, calibration, pod, fine-print, foil, white-on-black, posters
+
+==============================================================================
+Two-Track Sovereign Production Architecture & 4-Kit Print Calibration Suite
+==============================================================================
+
+Formalized **GEOMETOR Press** as a 100% sovereign independent publishing and print-design house (dropping university presses and literary agents) structured across **Division A (Books — archival cream/white interiors with obsidian/foil covers)** and **Division B (Special Projects — white-on-black & metallic-foil cards, museum posters, and architectural wall graphics)**, backed by a modular **4-Kit Print Calibration Suite** to evaluate print shops empirically before committing to production runs.
+
+Highlights
+----------
+
+- **Canonical Two-Track Vendor & Material Catalog**: Added ``resources/production.yaml`` and synchronized ``resources/production.json`` (mirrored into ``docsrc/_static/`` via ``docsrc/conf.py``), cataloging **28 verified Track 1 POD & Track 2 Fine Print House / PNW vendors** (including **6 in Oregon** and **4 more across the Pacific Northwest**), **7 archival paper specs**, **6 codified prepress physics laws**, and **4 calibration kits**, queryable via :mod:`geometor.press.production` and ``python -m geometor.press vendors``.
+- **4-Kit Print Calibration Generator** (:mod:`geometor.press.calibration` & ``python -m geometor.press calibrate``): Built automated WeasyPrint/SVG/Pillow generators producing **8 press-ready calibration files** in ``editions/calibration/``:
+  - **Kit 1** (``kit1_book_interior_6x9.pdf``): 16-page archival cream/white book interior specimen testing Latin/polytonic Greek/German typography, right-margin rail safety, ``0.15pt–1.50pt`` geometric hairlines, 4 *Vesica-to-φ* weight presets, 5-series mineral tint ramps, solid-black opacity show-through, and gutter lay-flat alignment.
+  - **Kit 2** (``kit2_book_cover_6x9.pdf`` + ``kit2_book_cover_foil_mask.pdf``): Full-bleed obsidian wrap + separate ``100% K`` vector foil mask testing ``0.25pt–2.00pt`` foil strokes, ``0.30pt–2.00pt`` gap bridging, foil text legibility, and ``±2mm`` spine drift rulers.
+  - **Kit 3** (``kit3_card_tarot_275x475.pdf`` + ``kit3_card_a2_5x7.pdf`` + ``kit3_card_foil_white_masks.pdf``): Tarot & 5"×7" dark-ground calibration cards with MPC/foil tolerances (``0.15mm–0.75mm`` strokes, ``0.30mm–1.50mm`` gaps), ``±0.5mm`` duplex corner registration mirrors, and clean ``100% K`` separation masks for opaque white ink and gold foil on dyed black stock.
+  - **Kit 4** (``kit4_poster_18x24.pdf`` + ``kit4_prodigi_art_foil_18x24.png``): ``18"×24"`` viewing-distance, shadow-separation, and line-continuity broadside paired with a pixel-verified 300 DPI ``5400×7200`` 3-channel RGBA PNG ready to upload directly to **Prodigi ``ART-FOIL``** (transparent foil + ``#FEFEFE`` opaque white + ``#000000`` matte UV black).
+- **Published Handbook**: Added :ref:`Two-Track Production & Print Calibration Handbook <press-production>` (``docsrc/production/index.rst``) and wired it into the homepage, header navigation, and Brand Strategy guide.
